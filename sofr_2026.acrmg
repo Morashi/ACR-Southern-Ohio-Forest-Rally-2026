@@ -1,0 +1,21 @@
+# An ACR Map Generator project: one location (ACR DT_TracksLocations), the menu entry its stages are listed
+# under. Each folder <stage>/ with a <stage>.toml is one of its stages; logo.png and tile.png here are its
+# menu images (docs/menu-images.md).
+
+schema = "acrmg/project"
+version = 1
+app_version = "0.13.0"  # the app that saved the project last
+
+[location]
+id = "sofr_2026"
+name = "Southern Ohio Forest Rally"
+country = "US"
+weather = "Greece"  # warm June summer weather (20-38 C, 0% snow, sun, clouds, rain, and valley mist)
+logo_style = "charcoal-gold"  # charcoal-black and gold 10-Year Anniversary SOFR theme
+logo_frame = false  # official 10-Year Anniversary SOFR emblem fitted directly
+plate_border = false  # plate.png carries the matching gold & black 10-Year Anniversary border
+plate_tag = false  # clean door rally plate without corner tag overlap
+
+[project]
+description = "Chillicothe, Ohio, USA — 2026 Southern Ohio Forest Rally (10th Anniversary) across Yoctangee Park, Shawnee State Forest, and Zaleski State Forest. All 10 official stages (SS1–SS20, 122.16 competition miles)."
+licence = "CC BY-SA 4.0"

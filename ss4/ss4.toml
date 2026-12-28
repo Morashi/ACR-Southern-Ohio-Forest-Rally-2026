@@ -1,0 +1,552 @@
+schema = "acrmg/stage"
+version = 1
+notes = "Fast, flowing Shawnee gravel stage climbing northwest up State Forest Road 1 over twin hollow bridges before charging west along State Forest Road 2 across Bald Knob Run and East Fork toward Upper Twin Creek\u2013Rocky Fork Road (SS4 & SS8 of the 2026 Southern Ohio Forest Rally)."
+
+[stage]
+name = "Disco Inferno"
+title = "SS4/SS8 Disco Inferno"
+
+[event]
+name = "Southern Ohio Forest Rally"
+year = 2026
+code = "SS4"
+date = 2026-06-12
+
+[source]
+file = "sofr_2026.acrmg"
+line = "SS4"
+imported = 2026-12-28
+note = "Southern Ohio Forest Rally 2026 official course with OGRIP / USGS 3DEP 1 m LiDAR DEM, classified point cloud, and 15 cm OSIP orthoimagery."
+
+[route]
+roads = ["State Forest Road 1", "State Forest Road 2"]
+length_km = 10.14
+surface = "GravelHard"
+
+[[route.bridges]]
+lat = 38.6785965
+lon = -83.2059948
+kind = "bridge"
+style = "concrete"
+length_m = 12.0
+parapet_height_m = 0.84
+stream_width_m = 5.8
+stream_reach_m = 34.0
+note = "St Forest Rd 1 concrete creek bridge (OSM way 667725847)"
+
+[[route.bridges]]
+lat = 38.6866372
+lon = -83.2103128
+kind = "bridge"
+style = "concrete"
+length_m = 10.0
+parapet_height_m = 0.84
+stream_width_m = 5.8
+stream_reach_m = 34.0
+note = "St Forest Rd 1 concrete creek bridge (OSM way 1286950967)"
+
+[[route.bridges]]
+lat = 38.6980219
+lon = -83.2152960
+kind = "culvert"
+style = "stone"
+length_m = 6.5
+stream_width_m = 3.4
+stream_reach_m = 24.0
+note = "Disco Inferno hollow culvert (LiDAR 1.2 m creek channel)"
+
+[[route.bridges]]
+lat = 38.6932577
+lon = -83.2440790
+kind = "culvert"
+style = "stone"
+length_m = 6.5
+stream_width_m = 3.4
+stream_reach_m = 24.0
+note = "Disco Inferno hollow culvert (LiDAR 1.2 m creek channel)"
+
+[timing]
+start = { lat = 38.6727250, lon = -83.2034685, note = "start, 0.17 km" }
+finish = { lat = 38.6900872, lon = -83.2598312, note = "finish, 10.30 km" }
+stop = { lat = 38.6909541, lon = -83.2609528, note = "stop, 10.48 km" }
+
+# Other ways to drive the stage, beside it in the game's menu (docs/stage-format.md)
+[[variants]]
+name = "reverse"
+reverse = true
+stop = { lat = 38.6717310, lon = -83.2024822, note = "reverse stop" }
+rally = [
+  { kind = "time_control", at = [-83.2601316, 38.6901020], heading = 264.8 },
+  { kind = "time_control", at = [-83.2600545, 38.6900382], heading = 265.2 },
+  { kind = "start", at = [-83.2598373, 38.6901242], heading = 261.1 },
+  { kind = "start", at = [-83.2598705, 38.6900501], heading = 264.2 },
+  { kind = "zone_end", at = [-83.2594757, 38.6901742], heading = 260.4 },
+  { kind = "zone_end", at = [-83.2595520, 38.6900990], heading = 260.4 },
+  { kind = "finish_warning", at = [-83.2039918, 38.6735124], heading = 349.1 },
+  { kind = "finish_warning", at = [-83.2040579, 38.6735021], heading = 349.1 },
+  { kind = "finish", at = [-83.2034490, 38.6727476], heading = 323.6 },
+  { kind = "finish", at = [-83.2035054, 38.6727145], heading = 323.6 },
+  { kind = "stop_3", at = [-83.2032106, 38.6724818], heading = 325.1 },
+  { kind = "stop_3", at = [-83.2032829, 38.6724641], heading = 325.7 },
+  { kind = "stop_2", at = [-83.2029724, 38.6722404], heading = 322.8 },
+  { kind = "stop_2", at = [-83.2030318, 38.6722045], heading = 322.8 },
+  { kind = "stop_1", at = [-83.2026852, 38.6719590], heading = 322.8 },
+  { kind = "stop_1", at = [-83.2027727, 38.6719516], heading = 322.8 },
+  { kind = "stop", at = [-83.2024933, 38.6717875], heading = 313.7 },
+  { kind = "stop", at = [-83.2024648, 38.6716761], heading = 309.2 },
+  { kind = "canopy_tent", at = [-83.2025029, 38.6716895], heading = 130.6 },
+  { kind = "radio_point", at = [-83.2597315, 38.6900672], heading = 260.3 },
+  { kind = "ambulance", at = [-83.2591857, 38.6903311], heading = 80.5 },
+  { kind = "medical_point", at = [-83.2592931, 38.6901929], heading = 260.4 },
+  { kind = "intervention_car", at = [-83.2589162, 38.6903611], heading = 79.3 },
+  { kind = "radio_point", at = [-83.2500357, 38.6963699], heading = 321.0 },
+  { kind = "radio_warning", at = [-83.2504838, 38.6960299], heading = 198.0 },
+  { kind = "radio_point", at = [-83.2403304, 38.6962111], heading = 213.3 },
+  { kind = "radio_warning", at = [-83.2408098, 38.6954477], heading = 212.3 },
+  { kind = "radio_point", at = [-83.2316698, 38.7011907], heading = 313.8 },
+  { kind = "radio_warning", at = [-83.2326802, 38.7015987], heading = 322.8 },
+  { kind = "radio_point", at = [-83.2178393, 38.7002678], heading = 314.6 },
+  { kind = "radio_warning", at = [-83.2182105, 38.7010854], heading = 8.6 },
+  { kind = "radio_point", at = [-83.2104076, 38.6867536], heading = 339.7 },
+  { kind = "radio_warning", at = [-83.2105856, 38.6875821], heading = 358.8 },
+  { kind = "radio_point", at = [-83.2034282, 38.6726264], heading = 325.8 },
+  { kind = "junction_arrow", at = [-83.2284739, 38.7009139], heading = 269.8, model = "left", color = "orange" },
+  { kind = "junction_arrow", at = [-83.2295134, 38.7011618], heading = 286.8, model = "left", color = "yellow" },
+  { kind = "distance_sign", at = [-83.2542356, 38.6916542], heading = 283.7, model = "150", color = "white" },
+  { kind = "distance_sign", at = [-83.2537057, 38.6914969], heading = 297.5, model = "100", color = "white" },
+  { kind = "distance_sign", at = [-83.2532427, 38.6912521], heading = 319.8, model = "50", color = "white" },
+  { kind = "distance_sign", at = [-83.2511246, 38.6956124], heading = 268.9, model = "150", color = "white" },
+  { kind = "distance_sign", at = [-83.2506688, 38.6957988], heading = 209.5, model = "100", color = "white" },
+  { kind = "distance_sign", at = [-83.2504821, 38.6962158], heading = 192.5, model = "50", color = "white" },
+  { kind = "distance_sign", at = [-83.2473168, 38.6960414], heading = 180.1, model = "150", color = "white" },
+  { kind = "distance_sign", at = [-83.2474028, 38.6964755], heading = 162.2, model = "100", color = "white" },
+  { kind = "distance_sign", at = [-83.2476203, 38.6968887], heading = 155.1, model = "50", color = "white" },
+  { kind = "distance_sign", at = [-83.2367879, 38.7015527], heading = 181.9, model = "150", color = "white" },
+  { kind = "distance_sign", at = [-83.2367553, 38.7020035], heading = 184.6, model = "100", color = "white" },
+  { kind = "distance_sign", at = [-83.2367098, 38.7024535], heading = 186.8, model = "50", color = "white" },
+]
+
+[pacenotes]
+crests = true
+
+[native_ground]
+enabled = true
+grass = "lush"
+rock = "lichen"
+land_cover = false
+
+[roadside]
+enabled = true
+ditches = true
+ditch_finish = "earth"
+guardrails = false
+parapets = false
+walls = false
+rockfaces = true
+rockface_min_slope_deg = 50.0
+runs = [
+  { kind = "ditch", side = "left", start = [-83.2024559, 38.6717135], end = [-83.2025903, 38.6718118] },
+  { kind = "ditch", side = "left", start = [-83.2036583, 38.6729173], end = [-83.2038408, 38.6731027] },
+  { kind = "ditch", side = "left", start = [-83.2039434, 38.6732634], end = [-83.2047557, 38.6752255] },
+  { kind = "ditch", side = "left", start = [-83.2048984, 38.6754312], end = [-83.2049894, 38.6755768] },
+  { kind = "ditch", side = "right", start = [-83.2068166, 38.6806593], end = [-83.2069031, 38.6809948] },
+  { kind = "ditch", side = "right", start = [-83.2070769, 38.6818295], end = [-83.2072079, 38.6824507] },
+  { kind = "ditch", side = "right", start = [-83.2076888, 38.6831878], end = [-83.2093786, 38.6853308] },
+  { kind = "ditch", side = "left", start = [-83.2106288, 38.6879232], end = [-83.2106209, 38.6882295] },
+  { kind = "ditch", side = "left", start = [-83.2106281, 38.6883734], end = [-83.2108511, 38.6893645] },
+  { kind = "ditch", side = "left", start = [-83.2115419, 38.6905002], end = [-83.2117167, 38.6908139] },
+  { kind = "ditch", side = "left", start = [-83.2119156, 38.6911183], end = [-83.2120441, 38.6914060] },
+  { kind = "ditch", side = "left", start = [-83.2121286, 38.6918151], end = [-83.2121427, 38.6918863] },
+  { kind = "ditch", side = "left", start = [-83.2122465, 38.6923109], end = [-83.2123465, 38.6928631] },
+  { kind = "ditch", side = "left", start = [-83.2128976, 38.6938043], end = [-83.2129945, 38.6939267] },
+  { kind = "ditch", side = "left", start = [-83.2134127, 38.6950249], end = [-83.2139062, 38.6958971] },
+  { kind = "ditch", side = "left", start = [-83.2141752, 38.6961891], end = [-83.2146805, 38.6972483] },
+  { kind = "ditch", side = "left", start = [-83.2148491, 38.6975045], end = [-83.2148982, 38.6975859] },
+  { kind = "ditch", side = "left", start = [-83.2150091, 38.6977436], end = [-83.2151496, 38.6978861] },
+  { kind = "ditch", side = "right", start = [-83.2164644, 38.6989916], end = [-83.2165707, 38.6991305] },
+  { kind = "ditch", side = "right", start = [-83.2169582, 38.6996398], end = [-83.2172040, 38.6998775] },
+  { kind = "ditch", side = "right", start = [-83.2173665, 38.7000049], end = [-83.2180340, 38.7005197] },
+  { kind = "ditch", side = "right", start = [-83.2180518, 38.7013553], end = [-83.2176321, 38.7019687] },
+  { kind = "ditch", side = "right", start = [-83.2176990, 38.7020205], end = [-83.2258599, 38.7032643] },
+  { kind = "ditch", side = "left", start = [-83.2269392, 38.7018276], end = [-83.2271327, 38.7016040] },
+  { kind = "ditch", side = "right", start = [-83.2293099, 38.7011319], end = [-83.2358721, 38.7005444] },
+  { kind = "rockface", side = "right", start = [-83.2340046, 38.7017245], end = [-83.2340399, 38.7016781] },
+  { kind = "rockface", side = "right", start = [-83.2342471, 38.7013170], end = [-83.2342907, 38.7012536] },
+  { kind = "ditch", side = "right", start = [-83.2359474, 38.7006954], end = [-83.2360729, 38.7011848] },
+  { kind = "ditch", side = "right", start = [-83.2361489, 38.7014081], end = [-83.2362307, 38.7023898] },
+  { kind = "ditch", side = "right", start = [-83.2362508, 38.7025866], end = [-83.2363435, 38.7028078] },
+  { kind = "ditch", side = "right", start = [-83.2365241, 38.7028355], end = [-83.2366753, 38.7024505] },
+  { kind = "ditch", side = "right", start = [-83.2366919, 38.7023070], end = [-83.2367484, 38.7016960] },
+  { kind = "ditch", side = "right", start = [-83.2367569, 38.7014619], end = [-83.2366948, 38.7003830] },
+  { kind = "ditch", side = "right", start = [-83.2366536, 38.7000970], end = [-83.2369409, 38.6988799] },
+  { kind = "ditch", side = "left", start = [-83.2379383, 38.6981354], end = [-83.2383552, 38.6978253] },
+  { kind = "ditch", side = "left", start = [-83.2386108, 38.6976439], end = [-83.2391477, 38.6972242] },
+  { kind = "ditch", side = "left", start = [-83.2395494, 38.6968774], end = [-83.2400749, 38.6964239] },
+  { kind = "ditch", side = "left", start = [-83.2402179, 38.6962829], end = [-83.2403073, 38.6961780] },
+  { kind = "ditch", side = "left", start = [-83.2403928, 38.6960712], end = [-83.2407806, 38.6955395] },
+  { kind = "ditch", side = "left", start = [-83.2408537, 38.6954478], end = [-83.2409764, 38.6952956] },
+  { kind = "ditch", side = "left", start = [-83.2411760, 38.6950977], end = [-83.2414887, 38.6947415] },
+  { kind = "ditch", side = "right", start = [-83.2435903, 38.6933154], end = [-83.2437426, 38.6932751] },
+  { kind = "ditch", side = "left", start = [-83.2446038, 38.6933185], end = [-83.2447959, 38.6933785] },
+  { kind = "ditch", side = "left", start = [-83.2452227, 38.6935547], end = [-83.2460270, 38.6939698] },
+  { kind = "ditch", side = "left", start = [-83.2461637, 38.6940657], end = [-83.2463517, 38.6943109] },
+  { kind = "ditch", side = "left", start = [-83.2463827, 38.6944889], end = [-83.2466120, 38.6952248] },
+  { kind = "ditch", side = "left", start = [-83.2469261, 38.6959009], end = [-83.2471601, 38.6965030] },
+  { kind = "ditch", side = "right", start = [-83.2476607, 38.6970133], end = [-83.2475910, 38.6968996] },
+  { kind = "ditch", side = "right", start = [-83.2474108, 38.6965683], end = [-83.2472949, 38.6962393] },
+  { kind = "ditch", side = "right", start = [-83.2473046, 38.6957359], end = [-83.2490593, 38.6951103] },
+  { kind = "ditch", side = "right", start = [-83.2491825, 38.6951591], end = [-83.2496266, 38.6958419] },
+  { kind = "ditch", side = "right", start = [-83.2496310, 38.6959840], end = [-83.2520318, 38.6942466] },
+  { kind = "ditch", side = "right", start = [-83.2520144, 38.6941032], end = [-83.2519976, 38.6940323] },
+  { kind = "ditch", side = "left", start = [-83.2519183, 38.6938255], end = [-83.2524134, 38.6928740] },
+  { kind = "ditch", side = "left", start = [-83.2523884, 38.6926089], end = [-83.2512792, 38.6926938] },
+  { kind = "ditch", side = "left", start = [-83.2511684, 38.6926736], end = [-83.2528060, 38.6909515] },
+  { kind = "ditch", side = "left", start = [-83.2530223, 38.6909857], end = [-83.2566634, 38.6915048] },
+  { kind = "ditch", side = "left", start = [-83.2568187, 38.6914745], end = [-83.2581659, 38.6904735] },
+  { kind = "ditch", side = "left", start = [-83.2584345, 38.6903107], end = [-83.2587217, 38.6902470] },
+  { kind = "wooden_fence", side = "left", start = [-83.2062221, 38.6791257], end = [-83.2063561, 38.6794515], offset_m = 2.50 },
+  { kind = "barbed_net", side = "left", start = [-83.2067350, 38.6803967], end = [-83.2068276, 38.6806943], offset_m = 2.50 },
+  { kind = "barbed_wire", side = "left", start = [-83.2070015, 38.6813651], end = [-83.2071008, 38.6819905], offset_m = 2.50, poles = "post" },
+  { kind = "wooden_fence", side = "left", start = [-83.2071281, 38.6821330], end = [-83.2071761, 38.6823642], offset_m = 2.50 },
+  { kind = "barbed_net", side = "left", start = [-83.2076213, 38.6830936], end = [-83.2078318, 38.6833727], offset_m = 2.50 },
+  { kind = "barbed_wire", side = "left", start = [-83.2079283, 38.6834954], end = [-83.2081423, 38.6837729], offset_m = 2.50, poles = "post" },
+  { kind = "wooden_fence", side = "left", start = [-83.2083709, 38.6840856], end = [-83.2089188, 38.6848355], offset_m = 2.50 },
+  { kind = "barbed_net", side = "left", start = [-83.2090099, 38.6849395], end = [-83.2096468, 38.6856235], offset_m = 2.50 },
+  { kind = "wooden_fence", side = "right", start = [-83.2023135, 38.6716224], end = [-83.2026363, 38.6718521], offset_m = 2.50 },
+  { kind = "barbed_net", side = "right", start = [-83.2036158, 38.6728748], end = [-83.2040613, 38.6736485], offset_m = 2.50 },
+  { kind = "barbed_wire", side = "right", start = [-83.2040942, 38.6737720], end = [-83.2043879, 38.6745854], offset_m = 2.50, poles = "post" },
+  { kind = "barbed_wire", side = "right", start = [-83.2048884, 38.6754149], end = [-83.2053121, 38.6762102], offset_m = 2.50, poles = "post" },
+  { kind = "wooden_fence", side = "right", start = [-83.2054876, 38.6769903], end = [-83.2055288, 38.6771858], offset_m = 2.50 },
+  { kind = "barbed_net", side = "right", start = [-83.2064196, 38.6796059], end = [-83.2065114, 38.6798288], offset_m = 2.50 },
+  { kind = "barbed_wire", side = "right", start = [-83.2065608, 38.6799488], end = [-83.2067457, 38.6804318], offset_m = 2.50, poles = "post" },
+  { kind = "wooden_fence", side = "right", start = [-83.2098391, 38.6858477], end = [-83.2099774, 38.6860347], offset_m = 2.50 },
+]
+
+[scenery]
+enabled = true
+trees = true
+buildings = true
+max_distance_m = 100.0
+far_trees_m = 240.0
+clearance_m = 0.35
+palette = "temperate"
+ground_cover = true
+cover_band_m = 35.0
+grass_density = "dense"
+
+[junctions]
+from_file = true
+
+[[junctions.side_roads]]
+name = "State Forest Road 5 GravelHard"
+surface = "GravelHard"
+points = [[-83.2284340, 38.7009450], [-83.2286440, 38.7008940], [-83.2287610, 38.7008530], [-83.2288110, 38.7008240], [-83.2288276, 38.7008077]]
+
+[install]
+art = { y = 0.52 }
+
+[rally]  # the rally day: signs, tape, spectators (3 · Props; docs/stage-format.md)
+marshals = true
+# where they go: placed by the rules, then edited on the map; the build uses them as they are
+objects = [
+  { kind = "time_control", at = [-83.2033348, 38.6725235], heading = 145.6 },
+  { kind = "time_control", at = [-83.2032761, 38.6725555], heading = 145.6 },
+  { kind = "start", at = [-83.2034918, 38.6727003], heading = 144.1 },
+  { kind = "start", at = [-83.2034351, 38.6727330], heading = 144.1 },
+  { kind = "zone_end", at = [-83.2036742, 38.6728847], heading = 142.4 },
+  { kind = "zone_end", at = [-83.2036686, 38.6729797], heading = 142.4 },
+  { kind = "finish_warning", at = [-83.2587372, 38.6902143], heading = 79.8 },
+  { kind = "finish_warning", at = [-83.2586640, 38.6902904], heading = 77.3 },
+  { kind = "finish", at = [-83.2598705, 38.6900501], heading = 84.2 },
+  { kind = "finish", at = [-83.2598373, 38.6901242], heading = 81.1 },
+  { kind = "stop_3", at = [-83.2603559, 38.6900290], heading = 90.0 },
+  { kind = "stop_3", at = [-83.2603566, 38.6900914], heading = 90.0 },
+  { kind = "stop_2", at = [-83.2607951, 38.6901347], heading = 171.3 },
+  { kind = "stop_2", at = [-83.2607178, 38.6901747], heading = 181.3 },
+  { kind = "stop_1", at = [-83.2607932, 38.6905673], heading = 172.6 },
+  { kind = "stop_1", at = [-83.2607223, 38.6905750], heading = 172.6 },
+  { kind = "stop", at = [-83.2609881, 38.6909406], heading = 154.5 },
+  { kind = "stop", at = [-83.2609160, 38.6909682], heading = 154.5 },
+  { kind = "canopy_tent", at = [-83.2609136, 38.6909851], heading = 334.5 },
+  { kind = "radio_point", at = [-83.2035482, 38.6727564], heading = 142.9 },
+  { kind = "ambulance", at = [-83.2038269, 38.6729620], heading = 322.0 },
+  { kind = "medical_point", at = [-83.2036978, 38.6729159], heading = 142.3 },
+  { kind = "intervention_car", at = [-83.2040251, 38.6731874], heading = 337.5 },
+  { kind = "radio_point", at = [-83.2103400, 38.6867736], heading = 159.7 },
+  { kind = "radio_warning", at = [-83.2099256, 38.6860359], heading = 152.5 },
+  { kind = "radio_point", at = [-83.2178393, 38.7002678], heading = 134.6 },
+  { kind = "radio_warning", at = [-83.2168928, 38.6996543], heading = 144.9 },
+  { kind = "radio_point", at = [-83.2316698, 38.7011907], heading = 133.8 },
+  { kind = "radio_warning", at = [-83.2308580, 38.7009504], heading = 69.7 },
+  { kind = "radio_point", at = [-83.2403176, 38.6962263], heading = 33.6 },
+  { kind = "radio_warning", at = [-83.2394589, 38.6969103], heading = 42.7 },
+  { kind = "radio_point", at = [-83.2500357, 38.6963699], heading = 141.0 },
+  { kind = "radio_warning", at = [-83.2497310, 38.6956380], heading = 192.0 },
+  { kind = "radio_point", at = [-83.2599023, 38.6901193], heading = 85.3 },
+  { kind = "tape", line = [[-83.2286830, 38.7009099], [-83.2286548, 38.7008606]] },
+  { kind = "plastic_barrier", at = [-83.2286860, 38.7008887], heading = 66.4 },
+  { kind = "plastic_barrier", at = [-83.2286771, 38.7008730], heading = 66.4 },
+  { kind = "no_public", at = [-83.2286879, 38.7009053], heading = 246.4 },
+  { kind = "no_public", at = [-83.2286625, 38.7008609], heading = 246.4 },
+  { kind = "tape", line = [[-83.2196195, 38.7024115], [-83.2196315, 38.7024621], [-83.2196396, 38.7025107], [-83.2196472, 38.7025580]] },
+  { kind = "no_public", at = [-83.2196366, 38.7024584], heading = 262.1 },
+  { kind = "tape", line = [[-83.2313063, 38.7007893], [-83.2313819, 38.7007839], [-83.2314781, 38.7008007], [-83.2315469, 38.7008494], [-83.2315827, 38.7009160], [-83.2315953, 38.7009717], [-83.2316056, 38.7010271], [-83.2316152, 38.7010763]] },
+  { kind = "no_public", at = [-83.2313683, 38.7007799], heading = 178.3 },
+  { kind = "no_public", at = [-83.2315908, 38.7009248], heading = 258.1 },
+  { kind = "tape", line = [[-83.2325254, 38.7014719], [-83.2325812, 38.7015013], [-83.2326331, 38.7015369], [-83.2326775, 38.7015761]] },
+  { kind = "no_public", at = [-83.2325811, 38.7014957], heading = 216.7 },
+  { kind = "tape", line = [[-83.2351346, 38.7002488], [-83.2351838, 38.7002050], [-83.2352445, 38.7001663], [-83.2353142, 38.7001383], [-83.2353973, 38.7001273], [-83.2354756, 38.7001324], [-83.2355493, 38.7001500], [-83.2356164, 38.7001757], [-83.2356778, 38.7002088], [-83.2357319, 38.7002475], [-83.2357796, 38.7002898]] },
+  { kind = "no_public", at = [-83.2351725, 38.7002076], heading = 135.5 },
+  { kind = "no_public", at = [-83.2354217, 38.7001230], heading = 182.5 },
+  { kind = "no_public", at = [-83.2356671, 38.7001967], heading = 216.7 },
+  { kind = "tape", line = [[-83.2472159, 38.6951028], [-83.2472299, 38.6950482], [-83.2472544, 38.6949949], [-83.2472989, 38.6949430], [-83.2473568, 38.6949055], [-83.2474194, 38.6948785], [-83.2474871, 38.6948592], [-83.2475545, 38.6948482], [-83.2476188, 38.6948408]] },
+  { kind = "no_public", at = [-83.2472227, 38.6950519], heading = 105.6 },
+  { kind = "no_public", at = [-83.2473877, 38.6948858], heading = 151.8 },
+  { kind = "tape", line = [[-83.2494242, 38.6951521], [-83.2494866, 38.6951743], [-83.2495452, 38.6952001], [-83.2496010, 38.6952359], [-83.2496461, 38.6952761], [-83.2496841, 38.6953174], [-83.2497204, 38.6953636]] },
+  { kind = "no_public", at = [-83.2494857, 38.6951689], heading = 208.0 },
+  { kind = "no_public", at = [-83.2496774, 38.6953019], heading = 234.7 },
+  { kind = "tape", line = [[-83.2507046, 38.6956575], [-83.2507568, 38.6956252], [-83.2508145, 38.6955979], [-83.2508767, 38.6955781], [-83.2509381, 38.6955644], [-83.2510007, 38.6955543]] },
+  { kind = "no_public", at = [-83.2507514, 38.6956226], heading = 145.6 },
+  { kind = "no_public", at = [-83.2509876, 38.6955516], heading = 170.3 },
+  { kind = "tape", line = [[-83.2606619, 38.6900152], [-83.2607489, 38.6900405], [-83.2608028, 38.6901026], [-83.2608157, 38.6901655], [-83.2608146, 38.6902186], [-83.2608129, 38.6902701], [-83.2608110, 38.6903209]] },
+  { kind = "no_public", at = [-83.2607418, 38.6900313], heading = 213.0 },
+  { kind = "no_public", at = [-83.2608198, 38.6902402], heading = 272.5 },
+  { kind = "tape", line = [[-83.2175772, 38.7019684], [-83.2176008, 38.7020331], [-83.2177010, 38.7020654], [-83.2177664, 38.7020477]] },
+  { kind = "no_public", at = [-83.2176015, 38.7020417], heading = 51.1 },
+  { kind = "tape", line = [[-83.2259196, 38.7032995], [-83.2259889, 38.7032807], [-83.2260594, 38.7032417], [-83.2261021, 38.7031971], [-83.2261406, 38.7031605], [-83.2261822, 38.7031225]] },
+  { kind = "no_public", at = [-83.2259835, 38.7032873], heading = 337.7 },
+  { kind = "no_public", at = [-83.2261644, 38.7031457], heading = 310.7 },
+  { kind = "tape", line = [[-83.2329416, 38.7020623], [-83.2329968, 38.7020902], [-83.2330546, 38.7021151], [-83.2331168, 38.7021358]] },
+  { kind = "no_public", at = [-83.2329904, 38.7020925], heading = 31.8 },
+  { kind = "tape", line = [[-83.2362764, 38.7028168], [-83.2363301, 38.7028684], [-83.2364133, 38.7029020], [-83.2365083, 38.7028950], [-83.2365817, 38.7028621]] },
+  { kind = "no_public", at = [-83.2363205, 38.7028678], heading = 42.6 },
+  { kind = "tape", line = [[-83.2473445, 38.6970968], [-83.2473706, 38.6971556], [-83.2474212, 38.6972076], [-83.2474815, 38.6972480], [-83.2475596, 38.6972747], [-83.2476513, 38.6972759], [-83.2477409, 38.6972399], [-83.2477774, 38.6971587], [-83.2477645, 38.6970980], [-83.2477418, 38.6970429], [-83.2477113, 38.6969916], [-83.2476818, 38.6969456]] },
+  { kind = "no_public", at = [-83.2473603, 38.6971487], heading = 65.8 },
+  { kind = "no_public", at = [-83.2475869, 38.6972833], heading = 6.4 },
+  { kind = "no_public", at = [-83.2477746, 38.6971119], heading = 258.5 },
+  { kind = "tape", line = [[-83.2513155, 38.6956222], [-83.2513853, 38.6956103], [-83.2514590, 38.6955688], [-83.2514972, 38.6955210], [-83.2515237, 38.6954741], [-83.2515471, 38.6954306], [-83.2515717, 38.6953874]] },
+  { kind = "no_public", at = [-83.2513823, 38.6956157], heading = 342.5 },
+  { kind = "no_public", at = [-83.2515449, 38.6954459], heading = 294.4 },
+  { kind = "tape", line = [[-83.2524766, 38.6928789], [-83.2525054, 38.6928243], [-83.2525189, 38.6927659], [-83.2525176, 38.6927054], [-83.2524933, 38.6926423], [-83.2524487, 38.6925919], [-83.2523938, 38.6925513], [-83.2523279, 38.6925203], [-83.2522635, 38.6925001], [-83.2521986, 38.6924834], [-83.2521309, 38.6924704]] },
+  { kind = "no_public", at = [-83.2525083, 38.6928319], heading = 288.0 },
+  { kind = "no_public", at = [-83.2524785, 38.6926149], heading = 236.2 },
+  { kind = "no_public", at = [-83.2522631, 38.6924952], heading = 201.1 },
+  { kind = "no_public", at = [-83.2197684, 38.7026914], heading = 172.3 },
+  { kind = "no_public", at = [-83.2259982, 38.7031695], heading = 125.8 },
+  { kind = "no_public", at = [-83.2518865, 38.6938536], heading = 70.7 },
+  { kind = "no_public", at = [-83.2519524, 38.6937817], heading = 256.5 },
+  { kind = "junction_arrow", at = [-83.2283051, 38.7009367], heading = 73.3, model = "right", color = "orange" },
+  { kind = "junction_arrow", at = [-83.2273865, 38.7013210], heading = 48.6, model = "right", color = "yellow" },
+  { kind = "distance_sign", at = [-83.2180983, 38.7007630], heading = 169.1, model = "150", color = "white" },
+  { kind = "distance_sign", at = [-83.2180789, 38.7011924], heading = 197.3, model = "100", color = "white" },
+  { kind = "distance_sign", at = [-83.2178802, 38.7016080], heading = 210.2, model = "50", color = "white" },
+  { kind = "distance_sign", at = [-83.2298650, 38.7012030], heading = 87.8, model = "150", color = "white" },
+  { kind = "distance_sign", at = [-83.2303904, 38.7010553], heading = 65.4, model = "100", color = "white" },
+  { kind = "distance_sign", at = [-83.2309230, 38.7008787], heading = 72.0, model = "50", color = "white" },
+  { kind = "distance_sign", at = [-83.2361792, 38.7016049], heading = 169.3, model = "150", color = "white" },
+  { kind = "distance_sign", at = [-83.2362178, 38.7020468], heading = 182.9, model = "100", color = "white" },
+  { kind = "distance_sign", at = [-83.2361968, 38.7025009], heading = 173.9, model = "50", color = "white" },
+  { kind = "distance_sign", at = [-83.2469163, 38.6959954], heading = 166.9, model = "150", color = "white" },
+  { kind = "distance_sign", at = [-83.2470857, 38.6964281], heading = 161.0, model = "100", color = "white" },
+  { kind = "distance_sign", at = [-83.2472813, 38.6968516], heading = 161.0, model = "50", color = "white" },
+  { kind = "distance_sign", at = [-83.2519802, 38.6938659], heading = 341.5, model = "150", color = "white" },
+  { kind = "distance_sign", at = [-83.2519229, 38.6934397], heading = 14.5, model = "100", color = "white" },
+  { kind = "distance_sign", at = [-83.2522376, 38.6930892], heading = 45.9, model = "50", color = "white" },
+  { kind = "spectator", at = [-83.2510846, 38.6957942], heading = 203.6, group = 1 },
+  { kind = "spectator", at = [-83.2510597, 38.6957947], heading = 162.2, group = 1 },
+  { kind = "spectator", at = [-83.2510526, 38.6957945], heading = 196.3, group = 1 },
+  { kind = "spectator", at = [-83.2510446, 38.6957946], heading = 141.9, group = 1 },
+  { kind = "spectator", at = [-83.2510755, 38.6957918], heading = 176.7, group = 1 },
+  { kind = "spectator", at = [-83.2510896, 38.6957902], heading = 196.5, group = 1 },
+  { kind = "spectator", at = [-83.2510829, 38.6958018], heading = 154.0, group = 1 },
+  { kind = "spectator", at = [-83.2510736, 38.6958043], heading = 161.3, group = 1 },
+  { kind = "spectator", at = [-83.2510683, 38.6957934], heading = 186.0, group = 1 },
+  { kind = "spectator", at = [-83.2510627, 38.6958084], heading = 160.5, group = 1 },
+  { kind = "tape", line = [[-83.2510334, 38.6957870], [-83.2510667, 38.6957828], [-83.2510977, 38.6957804]], group = 1 },
+  { kind = "spectator", at = [-83.2494876, 38.6953275], heading = 206.9, group = 2 },
+  { kind = "spectator", at = [-83.2495106, 38.6953502], heading = 208.5, group = 2 },
+  { kind = "spectator", at = [-83.2494980, 38.6953374], heading = 246.2, group = 2 },
+  { kind = "spectator", at = [-83.2494910, 38.6953337], heading = 219.5, group = 2 },
+  { kind = "spectator", at = [-83.2495127, 38.6953643], heading = 230.1, group = 2 },
+  { kind = "spectator", at = [-83.2494997, 38.6953474], heading = 235.6, group = 2 },
+  { kind = "spectator", at = [-83.2495030, 38.6953598], heading = 218.5, group = 2 },
+  { kind = "spectator", at = [-83.2494803, 38.6953548], heading = 209.3, group = 2 },
+  { kind = "spectator", at = [-83.2494944, 38.6953540], heading = 229.1, group = 2 },
+  { kind = "spectator", at = [-83.2494890, 38.6953470], heading = 213.9, group = 2 },
+  { kind = "tape", line = [[-83.2494882, 38.6953153], [-83.2495135, 38.6953365], [-83.2495378, 38.6953609]], group = 2 },
+  { kind = "spectator", at = [-83.2243052, 38.7035418], heading = 156.3, group = 3 },
+  { kind = "spectator", at = [-83.2242957, 38.7035495], heading = 179.1, group = 3 },
+  { kind = "spectator", at = [-83.2243331, 38.7035420], heading = 208.0, group = 3 },
+  { kind = "spectator", at = [-83.2243162, 38.7035413], heading = 164.5, group = 3 },
+  { kind = "spectator", at = [-83.2242889, 38.7035411], heading = 159.3, group = 3 },
+  { kind = "spectator", at = [-83.2243224, 38.7035473], heading = 197.3, group = 3 },
+  { kind = "tape", line = [[-83.2242762, 38.7035293], [-83.2243119, 38.7035317], [-83.2243477, 38.7035339]], group = 3 },
+  { kind = "spectator", at = [-83.2251394, 38.7034919], heading = 207.9, group = 4 },
+  { kind = "spectator", at = [-83.2251490, 38.7034981], heading = 175.1, group = 4 },
+  { kind = "spectator", at = [-83.2251548, 38.7035038], heading = 208.7, group = 4 },
+  { kind = "spectator", at = [-83.2251537, 38.7034918], heading = 189.3, group = 4 },
+  { kind = "spectator", at = [-83.2251310, 38.7034920], heading = 167.3, group = 4 },
+  { kind = "tape", line = [[-83.2251186, 38.7034820], [-83.2251688, 38.7034833]], group = 4 },
+  { kind = "spectator", at = [-83.2122757, 38.6917539], heading = 106.5, group = 5 },
+  { kind = "spectator", at = [-83.2122857, 38.6917607], heading = 75.9, group = 5 },
+  { kind = "spectator", at = [-83.2122757, 38.6917647], heading = 72.4, group = 5 },
+  { kind = "spectator", at = [-83.2122629, 38.6917196], heading = 80.7, group = 5 },
+  { kind = "spectator", at = [-83.2122652, 38.6917311], heading = 68.3, group = 5 },
+  { kind = "spectator", at = [-83.2122719, 38.6917593], heading = 98.2, group = 5 },
+  { kind = "spectator", at = [-83.2122740, 38.6917402], heading = 72.1, group = 5 },
+  { kind = "spectator", at = [-83.2122841, 38.6917436], heading = 104.3, group = 5 },
+  { kind = "tape", line = [[-83.2122489, 38.6917104], [-83.2122563, 38.6917437], [-83.2122632, 38.6917772]], group = 5 },
+  { kind = "spectator", at = [-83.2515880, 38.6954621], heading = 98.7, group = 6 },
+  { kind = "spectator", at = [-83.2515949, 38.6954570], heading = 99.5, group = 6 },
+  { kind = "spectator", at = [-83.2515905, 38.6954714], heading = 91.7, group = 6 },
+  { kind = "spectator", at = [-83.2516036, 38.6954469], heading = 86.5, group = 6 },
+  { kind = "spectator", at = [-83.2516165, 38.6954263], heading = 126.8, group = 6 },
+  { kind = "spectator", at = [-83.2516037, 38.6954641], heading = 128.9, group = 6 },
+  { kind = "spectator", at = [-83.2515936, 38.6954485], heading = 99.6, group = 6 },
+  { kind = "spectator", at = [-83.2515807, 38.6954789], heading = 125.3, group = 6 },
+  { kind = "tape", line = [[-83.2515620, 38.6954841], [-83.2515817, 38.6954472], [-83.2516027, 38.6954099]], group = 6 },
+  { kind = "spectator", at = [-83.2103081, 38.6889148], heading = 286.7, group = 7 },
+  { kind = "spectator", at = [-83.2103226, 38.6889613], heading = 249.4, group = 7 },
+  { kind = "spectator", at = [-83.2103207, 38.6889500], heading = 244.5, group = 7 },
+  { kind = "spectator", at = [-83.2103143, 38.6889426], heading = 256.1, group = 7 },
+  { kind = "spectator", at = [-83.2103146, 38.6889245], heading = 286.0, group = 7 },
+  { kind = "tape", line = [[-83.2103221, 38.6889013], [-83.2103294, 38.6889362], [-83.2103370, 38.6889710]], group = 7 },
+  { kind = "spectator", at = [-83.2257497, 38.7033752], heading = 140.4, group = 8 },
+  { kind = "spectator", at = [-83.2257037, 38.7033773], heading = 145.1, group = 8 },
+  { kind = "spectator", at = [-83.2257235, 38.7033844], heading = 190.5, group = 8 },
+  { kind = "spectator", at = [-83.2257670, 38.7033935], heading = 198.5, group = 8 },
+  { kind = "spectator", at = [-83.2257266, 38.7033749], heading = 155.6, group = 8 },
+  { kind = "spectator", at = [-83.2257077, 38.7033898], heading = 171.1, group = 8 },
+  { kind = "spectator", at = [-83.2257103, 38.7033837], heading = 166.8, group = 8 },
+  { kind = "spectator", at = [-83.2257461, 38.7033843], heading = 164.8, group = 8 },
+  { kind = "spectator", at = [-83.2257558, 38.7033803], heading = 144.0, group = 8 },
+  { kind = "tape", line = [[-83.2256871, 38.7033701], [-83.2257305, 38.7033647], [-83.2257729, 38.7033581]], group = 8 },
+  { kind = "spectator", at = [-83.2517069, 38.6926145], heading = 169.1, group = 9 },
+  { kind = "spectator", at = [-83.2517044, 38.6926257], heading = 127.0, group = 9 },
+  { kind = "spectator", at = [-83.2517245, 38.6926119], heading = 149.6, group = 9 },
+  { kind = "spectator", at = [-83.2517134, 38.6926348], heading = 158.8, group = 9 },
+  { kind = "tape", line = [[-83.2517289, 38.6925953], [-83.2516821, 38.6926147]], group = 9 },
+  { kind = "spectator", at = [-83.2097090, 38.6859136], heading = 235.3, group = 10 },
+  { kind = "spectator", at = [-83.2096985, 38.6859086], heading = 215.4, group = 10 },
+  { kind = "spectator", at = [-83.2097036, 38.6859229], heading = 221.6, group = 10 },
+  { kind = "spectator", at = [-83.2096857, 38.6859171], heading = 259.2, group = 10 },
+  { kind = "spectator", at = [-83.2097237, 38.6859333], heading = 253.3, group = 10 },
+  { kind = "spectator", at = [-83.2097037, 38.6859312], heading = 227.6, group = 10 },
+  { kind = "spectator", at = [-83.2097143, 38.6859229], heading = 213.8, group = 10 },
+  { kind = "tape", line = [[-83.2097052, 38.6858927], [-83.2097236, 38.6859148], [-83.2097416, 38.6859369]], group = 10 },
+  { kind = "spectator", at = [-83.2189956, 38.7020795], heading = 211.5, group = 11 },
+  { kind = "spectator", at = [-83.2189801, 38.7020707], heading = 238.6, group = 11 },
+  { kind = "spectator", at = [-83.2189898, 38.7020870], heading = 244.0, group = 11 },
+  { kind = "spectator", at = [-83.2189869, 38.7020771], heading = 221.8, group = 11 },
+  { kind = "spectator", at = [-83.2189719, 38.7020787], heading = 192.7, group = 11 },
+  { kind = "spectator", at = [-83.2189657, 38.7020672], heading = 236.6, group = 11 },
+  { kind = "spectator", at = [-83.2189596, 38.7020767], heading = 201.6, group = 11 },
+  { kind = "spectator", at = [-83.2189601, 38.7020609], heading = 242.1, group = 11 },
+  { kind = "spectator", at = [-83.2189560, 38.7020689], heading = 203.7, group = 11 },
+  { kind = "spectator", at = [-83.2189588, 38.7020537], heading = 226.1, group = 11 },
+  { kind = "tape", line = [[-83.2189572, 38.7020414], [-83.2189854, 38.7020589], [-83.2190140, 38.7020782]], group = 11 },
+  { kind = "spectator", at = [-83.2367245, 38.7026706], heading = 78.9, group = 12 },
+  { kind = "spectator", at = [-83.2367299, 38.7026413], heading = 85.3, group = 12 },
+  { kind = "spectator", at = [-83.2367315, 38.7026483], heading = 101.7, group = 12 },
+  { kind = "spectator", at = [-83.2367326, 38.7026557], heading = 116.2, group = 12 },
+  { kind = "spectator", at = [-83.2367465, 38.7026474], heading = 80.0, group = 12 },
+  { kind = "spectator", at = [-83.2367274, 38.7026774], heading = 113.2, group = 12 },
+  { kind = "tape", line = [[-83.2367080, 38.7026859], [-83.2367147, 38.7026572], [-83.2367209, 38.7026288]], group = 12 },
+  { kind = "spectator", at = [-83.2224732, 38.7032944], heading = 189.9, group = 13 },
+  { kind = "spectator", at = [-83.2224398, 38.7032906], heading = 182.1, group = 13 },
+  { kind = "spectator", at = [-83.2224565, 38.7032911], heading = 178.1, group = 13 },
+  { kind = "spectator", at = [-83.2224505, 38.7032999], heading = 177.0, group = 13 },
+  { kind = "spectator", at = [-83.2224848, 38.7032907], heading = 161.0, group = 13 },
+  { kind = "spectator", at = [-83.2224646, 38.7033028], heading = 189.1, group = 13 },
+  { kind = "spectator", at = [-83.2224404, 38.7033032], heading = 160.0, group = 13 },
+  { kind = "spectator", at = [-83.2224635, 38.7032967], heading = 182.4, group = 13 },
+  { kind = "spectator", at = [-83.2224438, 38.7032960], heading = 180.3, group = 13 },
+  { kind = "tape", line = [[-83.2224254, 38.7032822], [-83.2224618, 38.7032808], [-83.2224976, 38.7032798]], group = 13 },
+  { kind = "spectator", at = [-83.2108229, 38.6887505], heading = 81.0, group = 14 },
+  { kind = "spectator", at = [-83.2108217, 38.6887381], heading = 95.7, group = 14 },
+  { kind = "spectator", at = [-83.2108199, 38.6887177], heading = 69.0, group = 14 },
+  { kind = "spectator", at = [-83.2108182, 38.6887272], heading = 95.1, group = 14 },
+  { kind = "tape", line = [[-83.2108035, 38.6887087], [-83.2108080, 38.6887355], [-83.2108127, 38.6887623]], group = 14 },
+  { kind = "spectator", at = [-83.2372207, 38.6990047], heading = 104.5, group = 15 },
+  { kind = "spectator", at = [-83.2372133, 38.6990139], heading = 123.2, group = 15 },
+  { kind = "spectator", at = [-83.2371935, 38.6990384], heading = 125.1, group = 15 },
+  { kind = "spectator", at = [-83.2371834, 38.6990467], heading = 102.6, group = 15 },
+  { kind = "spectator", at = [-83.2372377, 38.6990190], heading = 124.9, group = 15 },
+  { kind = "spectator", at = [-83.2372287, 38.6990269], heading = 136.3, group = 15 },
+  { kind = "spectator", at = [-83.2372087, 38.6990178], heading = 115.7, group = 15 },
+  { kind = "spectator", at = [-83.2372316, 38.6990348], heading = 125.6, group = 15 },
+  { kind = "tape", line = [[-83.2371670, 38.6990494], [-83.2371928, 38.6990194], [-83.2372175, 38.6989932]], group = 15 },
+  { kind = "spectator", at = [-83.2067150, 38.6817643], heading = 288.9, group = 16 },
+  { kind = "spectator", at = [-83.2067133, 38.6817483], heading = 293.6, group = 16 },
+  { kind = "spectator", at = [-83.2066986, 38.6817634], heading = 281.9, group = 16 },
+  { kind = "spectator", at = [-83.2067085, 38.6817548], heading = 287.0, group = 16 },
+  { kind = "spectator", at = [-83.2067062, 38.6817323], heading = 254.0, group = 16 },
+  { kind = "spectator", at = [-83.2067041, 38.6817420], heading = 247.4, group = 16 },
+  { kind = "spectator", at = [-83.2066906, 38.6817434], heading = 273.1, group = 16 },
+  { kind = "spectator", at = [-83.2067106, 38.6817379], heading = 285.8, group = 16 },
+  { kind = "tape", line = [[-83.2067215, 38.6817203], [-83.2067247, 38.6817472], [-83.2067278, 38.6817742]], group = 16 },
+  { kind = "spectator", at = [-83.2063568, 38.6803982], heading = 235.5, group = 17 },
+  { kind = "spectator", at = [-83.2063644, 38.6803868], heading = 257.7, group = 17 },
+  { kind = "spectator", at = [-83.2063697, 38.6803958], heading = 237.3, group = 17 },
+  { kind = "spectator", at = [-83.2063629, 38.6803755], heading = 235.1, group = 17 },
+  { kind = "spectator", at = [-83.2063442, 38.6803825], heading = 225.2, group = 17 },
+  { kind = "spectator", at = [-83.2063539, 38.6803924], heading = 227.5, group = 17 },
+  { kind = "spectator", at = [-83.2063475, 38.6803885], heading = 278.1, group = 17 },
+  { kind = "spectator", at = [-83.2063565, 38.6803832], heading = 264.5, group = 17 },
+  { kind = "tape", line = [[-83.2063705, 38.6803637], [-83.2063779, 38.6803835], [-83.2063841, 38.6804012]], group = 17 },
+  { kind = "spectator", at = [-83.2175078, 38.7015714], heading = 339.9, group = 18 },
+  { kind = "spectator", at = [-83.2175300, 38.7015469], heading = 317.7, group = 18 },
+  { kind = "spectator", at = [-83.2175367, 38.7015375], heading = 321.6, group = 18 },
+  { kind = "spectator", at = [-83.2175031, 38.7015613], heading = 337.8, group = 18 },
+  { kind = "spectator", at = [-83.2175454, 38.7015404], heading = 297.5, group = 18 },
+  { kind = "tape", line = [[-83.2175642, 38.7015376], [-83.2175371, 38.7015611], [-83.2175040, 38.7015921]], group = 18 },
+  { kind = "spectator", at = [-83.2131499, 38.6938653], heading = 64.7, group = 19 },
+  { kind = "spectator", at = [-83.2131402, 38.6938441], heading = 45.3, group = 19 },
+  { kind = "spectator", at = [-83.2131543, 38.6938719], heading = 66.1, group = 19 },
+  { kind = "spectator", at = [-83.2131527, 38.6938535], heading = 64.0, group = 19 },
+  { kind = "spectator", at = [-83.2131061, 38.6938026], heading = 88.9, group = 19 },
+  { kind = "spectator", at = [-83.2131672, 38.6938704], heading = 67.6, group = 19 },
+  { kind = "spectator", at = [-83.2131331, 38.6938366], heading = 64.4, group = 19 },
+  { kind = "spectator", at = [-83.2131602, 38.6938501], heading = 37.9, group = 19 },
+  { kind = "spectator", at = [-83.2131408, 38.6938521], heading = 84.1, group = 19 },
+  { kind = "spectator", at = [-83.2131270, 38.6938264], heading = 63.8, group = 19 },
+  { kind = "spectator", at = [-83.2130982, 38.6937944], heading = 49.3, group = 19 },
+  { kind = "spectator", at = [-83.2131207, 38.6938000], heading = 69.7, group = 19 },
+  { kind = "tape", line = [[-83.2130798, 38.6937894], [-83.2131057, 38.6938224], [-83.2131302, 38.6938559], [-83.2131533, 38.6938896]], group = 19 },
+  { kind = "spectator", at = [-83.2353978, 38.7003853], heading = 131.1, group = 20 },
+  { kind = "spectator", at = [-83.2353963, 38.7003950], heading = 133.6, group = 20 },
+  { kind = "spectator", at = [-83.2354004, 38.7003904], heading = 143.3, group = 20 },
+  { kind = "spectator", at = [-83.2354053, 38.7003823], heading = 151.1, group = 20 },
+  { kind = "spectator", at = [-83.2354124, 38.7003864], heading = 167.9, group = 20 },
+  { kind = "spectator", at = [-83.2354079, 38.7003917], heading = 112.0, group = 20 },
+  { kind = "tape", line = [[-83.2353786, 38.7003894], [-83.2353895, 38.7003790], [-83.2354006, 38.7003699]], group = 20 },
+  { kind = "spectator", at = [-83.2067112, 38.6808512], heading = 285.0, group = 21 },
+  { kind = "spectator", at = [-83.2067117, 38.6808647], heading = 280.3, group = 21 },
+  { kind = "tape", line = [[-83.2067198, 38.6808389], [-83.2067288, 38.6808731]], group = 21 },
+]
+
+[terrain]
+crs = "EPSG:6550"
+resolution = 1.0
+margin = 1000
+
+[[links]]
+title = "Southern Ohio Forest Rally (Chillicothe, Ohio)"
+url = "https://southernohioforestrally.com/"
+
+[[links]]
+title = "Ohio Department of Natural Resources — Division of Forestry (Shawnee & Zaleski State Forests)"
+url = "https://ohiodnr.gov/discover-and-learn/safety-conservation/about-ODNR/forestry"
+
+[[links]]
+title = "Ohio Geographically Referenced Information Program (OGRIP OSIP LiDAR & Orthoimagery)"
+url = "https://ogrip.oit.ohio.gov/"
+
+[export.stage_ir]
+id = "sofr_2026_ss4"
+surfaces = { ditch_earth = "DB0+" }
+verge_m = 2.2
+corner_cut_m = 1.8
+
+[[export.stage_ir.variants]]
+name = "full"

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Prebuilt v1.0.0 Download & Drag-and-Drop Installation Guide
+    url: https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest
+    about: Download all 4 v1.0.0 .zip parts and follow the ~mods installation steps
+  - name: Private Security Advisory
+    url: https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/security/advisories/new
+    about: Privately report security or release-integrity concerns
