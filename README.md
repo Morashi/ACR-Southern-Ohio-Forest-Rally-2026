@@ -6,7 +6,8 @@
 
 Complete **10-track / 20-drive (Forward & Reverse)** recreation of the **2026 Southern Ohio Forest Rally** (`SS1–SS20`, `122.16` competition miles / `196.70 km` across all 20 timed runs) spanning historic **Yoctangee Park** in Chillicothe, **Shawnee State Forest** (Scioto County), and **Zaleski State Forest** (Vinton & Athens Counties), Ohio, USA, built for **Assetto Corsa Rally**.
 
-- **In-Game Location:** `Southern Ohio Forest Rally` (`Chillicothe, Ohio, USA`, US flag)
+- **In-Game Location:** `Southern Ohio Forest Rally` (`Chillicothe, Ohio, USA`, US flag, `98% Gravel / 2% Tarmac`)
+- **Latest Release:** [`v1.1.0`](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/tag/v1.1.0) ([Changelog & Patch Notes](CHANGELOG.md))
 - **Courses:** All 10 unique 2026 SOFR tracks (`98.35 km` / `61.08 mi` one-way; `196.70 km` / `122.16 mi` total across 20 Forward & Reverse drives)
 - **Made with:** [ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator) (`0.13.0`)
 - **Stage Design Licence:** [CC BY-SA 4.0](LICENSE) ([Credits & Attributions](CREDITS.md))
@@ -54,7 +55,7 @@ Complete **10-track / 20-drive (Forward & Reverse)** recreation of the **2026 So
 
 ## Drag-and-Drop Installation (Prebuilt Mod)
 
-Because GitHub limits individual release files to 2 GiB and the complete 10-stage UE 5.6 mod totals **6.27 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.0.0`)**](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) is provided as **4 standard `.zip` archives** (built-in Windows Explorer works directly — no 7-Zip or split-archive tool needed):
+Because GitHub limits individual release files to 2 GiB and the complete 10-stage UE 5.6 mod totals **6.27 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.1.0`)**](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) is provided as **4 standard `.zip` archives** (built-in Windows Explorer works directly — no 7-Zip or split-archive tool needed):
 
 1. Download all **4 `.zip` parts** from the [**latest Release**](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest):
    - `Southern_Ohio_Forest_Rally_2026_Part1_of_4.zip` *(Menu Registry, SS1/SS2 Yoctangee Park, SS3/SS7 Diagon Alley, SS4/SS8 Disco Inferno)*
@@ -108,6 +109,7 @@ logo.png                    # Official 10-Year Anniversary SOFR menu emblem
 plate.png                   # Car door & hood rally plate artwork
 tile.png                    # Location selection card background
 LICENSE                     # Full CC BY-SA 4.0 legal text
+CHANGELOG.md                # Release history & v1.1.0 patch notes
 CREDITS.md                  # Tool & open-data attributions summary
 CODE_OF_CONDUCT.md          # Contributor Covenant Code of Conduct
 CONTRIBUTING.md             # Bug reporting & contribution guidelines
@@ -134,10 +136,10 @@ ss15/                       # SS15 / SS20 — Church of the Raccoons (8.33 km Gr
 
 ### Opening & Rebuilding From Project Source
 
-- **Players:** No build tools are needed — download and extract all **4 prebuilt `v1.0.0` release `.zip` archives** from [GitHub Releases](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
+- **Players:** No build tools are needed — download and extract all **4 prebuilt `v1.1.0` release `.zip` archives** from [GitHub Releases](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
 - **Stage Builders:** This project was built on [**ACR Map Generator**](https://github.com/icq4ever/ACRMapGenerator) `0.13.0` with custom Ohio/Appalachian builder extensions enabled:
   - **Custom Open-Data Providers (`EPSG:6550`):** `us_oh_ogrip_dem` (OGRIP / USGS 3DEP `0.76–1.0 m` LiDAR DEM), `us_oh_3dep_ept` (USGS 3DEP Ohio Statewide Phase 2 & Phase 3 classified EPT LiDAR point clouds), and `us_oh_osip` (OGRIP OSIP `15 cm` orthoimagery).
-  - **Extended Strict TOML Schema Keys (`ss*/ss*.toml`):** `[[route.bridges]]` (3D concrete/stone/timber bridges & creek culverts), `[[route.fords]]` (3D low-water creek fords & bank boulders), and `[export.stage_ir]` `verge_m` / `corner_cut_m` (calibrated track-limit corridors).
+  - **Extended Strict TOML Schema Keys (`ss*/ss*.toml`):** `[[route.bridges]]` (3D concrete/stone/timber bridges & creek culverts), `[[route.fords]]` (3D low-water creek fords & bank boulders), `[rally] objects` `camping_tent` & `picnic_chair` CrowdProps, and `[export.stage_ir]` `verge_m` / `corner_cut_m` (calibrated track-limit corridors).
   - Because stock upstream `ACR Map Generator 0.13.0` uses strict Pydantic validation (`extra="forbid"`), opening these `.toml` files in an unmodified stock `0.13.0` build requires either a generator build supporting those extensions or removing those extended TOML blocks first.
 
 ---

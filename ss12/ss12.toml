@@ -323,6 +323,14 @@ objects = [
   { kind = "spectator", at = [-82.3840731, 39.3056380], heading = 187.0, group = 3 },
   { kind = "parked_car", at = [-82.3839706, 39.3054513], heading = 96.1, model = "sedan", color = "white" },
   { kind = "parked_car", at = [-82.3838976, 39.3054723], heading = 96.0, model = "estate", color = "gray" },
+  { kind = "picnic_chair", at = [-82.3824837, 39.3142064], heading = 37.0, model = "folding", color = "blue" },
+  { kind = "picnic_chair", at = [-82.3825202, 39.3142488], heading = 62.3, model = "folding", color = "green" },
+  { kind = "camping_tent", at = [-82.3952976, 39.3144356], heading = 355.9, model = "tunnel", color = "orange" },
+  { kind = "picnic_chair", at = [-82.3953049, 39.3144962], heading = 346.1, model = "upright", color = "gray" },
+  { kind = "picnic_chair", at = [-82.3952062, 39.3145269], heading = 311.5, model = "folding", color = "white" },
+  { kind = "picnic_chair", at = [-82.3951934, 39.3145673], heading = 291.1, model = "upright", color = "blue" },
+  { kind = "picnic_chair", at = [-82.3841678, 39.3056577], heading = 154.3, model = "upright", color = "green" },
+  { kind = "picnic_chair", at = [-82.3839681, 39.3056451], heading = 221.1, model = "folding", color = "blue" },
 ]
 
 [terrain]

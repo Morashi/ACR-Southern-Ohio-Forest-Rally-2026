@@ -318,6 +318,18 @@ objects = [
   { kind = "parked_car", at = [-82.3958721, 39.2879010], heading = 95.6, model = "hatchback", color = "red" },
   { kind = "parked_car", at = [-82.3958642, 39.2879638], heading = 95.6, model = "sedan", color = "white" },
   { kind = "crew_van", at = [-82.3962930, 39.2878145], heading = 97.1, model = "passenger", color = "white" },
+  { kind = "picnic_chair", at = [-82.3939636, 39.2927847], heading = 21.6, model = "folding", color = "white" },
+  { kind = "picnic_chair", at = [-82.3940297, 39.2929093], heading = 88.7, model = "upright", color = "blue" },
+  { kind = "camping_tent", at = [-82.3979020, 39.2966250], heading = 16.6, model = "tunnel", color = "blue" },
+  { kind = "picnic_chair", at = [-82.3979050, 39.2966540], heading = 18.6, model = "upright", color = "green" },
+  { kind = "picnic_chair", at = [-82.3978668, 39.2966527], heading = 349.8, model = "folding", color = "blue" },
+  { kind = "camping_tent", at = [-82.3959892, 39.2876803], heading = 352.7, model = "dome", color = "blue" },
+  { kind = "camping_tent", at = [-82.3962616, 39.2877351], heading = 43.6, model = "tunnel", color = "orange" },
+  { kind = "picnic_chair", at = [-82.3959841, 39.2877325], heading = 335.8, model = "folding", color = "green" },
+  { kind = "picnic_chair", at = [-82.3960258, 39.2877313], heading = 339.0, model = "upright", color = "gray" },
+  { kind = "picnic_chair", at = [-82.3961231, 39.2877278], heading = 7.7, model = "folding", color = "white" },
+  { kind = "picnic_chair", at = [-82.3961714, 39.2877463], heading = 27.8, model = "upright", color = "blue" },
+  { kind = "picnic_chair", at = [-82.3960019, 39.2877171], heading = 339.6, model = "upright", color = "green" },
 ]
 
 [terrain]
