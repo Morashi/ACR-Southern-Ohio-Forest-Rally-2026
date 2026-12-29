@@ -263,6 +263,8 @@ objects = [
   { kind = "distance_sign", at = [-82.3602253, 39.2948056], heading = 249.5, model = "100", color = "white" },
   { kind = "distance_sign", at = [-82.3595315, 39.2949180], heading = 277.0, model = "50", color = "white" },
   { kind = "distance_sign", at = [-82.3592171, 39.3016886], heading = 83.9, model = "150", color = "white" },
+  { kind = "distance_sign", at = [-82.3597531, 39.3014993], heading = 53.7, model = "100", color = "white" },
+  { kind = "distance_sign", at = [-82.3602441, 39.3012944], heading = 75.1, model = "50", color = "white" },
   { kind = "intervention_car", at = [-82.3576750, 39.2779429], heading = 348.9 },
   { kind = "tape", line = [[-82.3610252, 39.2946011], [-82.3609727, 39.2946814], [-82.3608966, 39.2947019], [-82.3608411, 39.2947182], [-82.3607809, 39.2947368], [-82.3607206, 39.2947552]] },
   { kind = "no_public", at = [-82.3609875, 39.2946785], heading = 321.6 },
