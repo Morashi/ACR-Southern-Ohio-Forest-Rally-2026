@@ -1,5 +1,17 @@
 # Changelog — 2026 Southern Ohio Forest Rally (Assetto Corsa Rally)
 
+## `v1.2.0` — Full Yoctangee Park & Chillicothe Civic Replica, Sub-Metre LiDAR Road-Bench Realignments, Bear Lake & Detailed Civic Buildings (2026-12-29)
+
+- **`SS1 / SS2 Yoctangee Park` Full Chillicothe Park & Street-Network Replica:**
+  - Removed all `1,214` wild thorny `Boxthorn` forest shrubs, dead-leaf mounds, and rural wooden street fences across Yoctangee Park in favor of manicured low park lawn turf (`ground_cover_style = "park"`), clay baseball infield diamonds (`[[route.ground_areas]]`), and clean park curbs.
+  - Rendered **25 connected crossroads & park street loops (`4.30 km`)** (`N. Mulberry St`, `Enderlin Circle` full southern loop past the Pump House & Tennis Courts, `Yoctangee Parkway`, `East & West Water St`, `Park St`, `Arch St`, `Borlands Crossing` & 4-plex loop, `N. High St / SR-104`, `Church St`, `Wharf St`) plus **9 paved asphalt parking lots (`7.41 ha` tarmac)** across Chillicothe High School, VA Memorial Stadium, Municipal Pool, Pump House, and Memorial Armory.
+  - Added **Yoctangee Park Lake (Swan Lake)**, **North Levee Ponds East & West**, and **Chillicothe Municipal Swimming Pool** (`[[route.waters]]`, `M_Water`), replaced every plain concrete block building with **320 detailed 3D & American red-brick / buff-limestone / wood-clapboard civic facade pieces (`0` `acrmg_building` boxes and `0` shape-proxy blocks)**, and populated Victorian street lamps, athletic stadium floodlights, park gazebos, wooden picnic tables, park benches, waste bins, civic flagpoles, ornamental hedges, and parked cars.
+- **Sub-Metre `0.75 m` LiDAR Road-Bench Realignments, Bear Lake, Raccoon Creek Bridge & NLCD Land Cover Across All 10 Stages (`20` Drives):**
+  - Realigned `SS6 / SS10 Pound The Alarm` (`s = 5.9–6.5 km`) onto the true `0.75 m` LiDAR carved `FR 1 / FR 14` mountain bench (eliminating a `+21.4 m` TIGER ridge cliff) and added the Odle Creek concrete box culvert near the finish; snapped `SS11 / SS16 Courtneys Web` (`s = 0.47–0.80 km`) onto the real `Webb Hollow Rd` gravel T-junction; realigned `SS14 / SS19 Will Tract South` pre-start / Reverse-stop staging onto `OH-278` across a newly modeled `26 m` concrete creek bridge over **Raccoon Creek**; and snapped `SS15 / SS20 Church of the Raccoons` (`s = 3.52–4.05 km`) onto the carved LiDAR S-switchback shelf (eliminating a `-14.56 m` ravine drop).
+  - Added **Bear Lake** (`[[route.waters]]`, `z = 256.59 m`) and lakeside picnic tables/benches at Official Spectator Area 2 on `SS5 / SS9 Top Gun North`, and enabled `< 10,000`-tri detailed buildings + U.S. public-domain **USGS / MRLC NLCD 2021** `[native_ground] land_cover = true` across all 10 stages (`0` concrete block buildings, `0` `shape_proxy_instances`, `0` `dropped_on_road_total`, `0` check failures, and `0` pacenote mismatches across all `20` drives).
+
+---
+
 ## `v1.1.0` — Official Spectator Campground Tents, Folding Lawn Chairs & Multi-Rally Coexistence Sync (2026-12-28)
 
 - Added native ACR `camping_tent` (`SM_CampingTentA`/`B`) and `picnic_chair` (`SM_PicnicChairA1`/`A2`) camp and spectator lawn-chair details across all 5 official **2026 SOFR Spectator Guide** viewing zones (`Spectator Areas 1–5`: Yoctangee Park / Borlands Crossing & Chillicothe High School Parc Exposé, Bear Lake / FR 4 on `SS5/SS9`, FR 1 on `SS6/SS10`, Gaskill Hill Rd on `SS11/SS16`, and Long Ridge Rd on `SS13/SS18`) plus remaining stage enclosures and the `SS15/SS20` Power Stage podium arena.

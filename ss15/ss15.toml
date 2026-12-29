@@ -94,8 +94,6 @@ rally = [
   { kind = "radio_warning", at = [-82.3818190, 39.2932728], heading = 241.4 },
   { kind = "radio_point", at = [-82.3725822, 39.3050356], heading = 263.0 },
   { kind = "radio_warning", at = [-82.3737296, 39.3049090], heading = 254.9 },
-  { kind = "radio_point", at = [-82.3597513, 39.3014390], heading = 233.7 },
-  { kind = "radio_warning", at = [-82.3606843, 39.3009764], heading = 186.9 },
   { kind = "radio_point", at = [-82.3594198, 39.2907914], heading = 2.3 },
   { kind = "radio_warning", at = [-82.3593332, 39.2917211], heading = 353.6 },
   { kind = "radio_point", at = [-82.3578224, 39.2769133], heading = 11.6 },
@@ -116,8 +114,7 @@ grass = "green"
 dirt = "soil"
 rock = "warm"
 verge = "pebbles"
-land_cover = false
-
+land_cover = true
 [roadside]
 enabled = true
 ditches = true
@@ -202,6 +199,7 @@ runs = [
 enabled = true
 trees = true
 buildings = true
+building_style = "detailed"
 max_distance_m = 100.0
 far_trees_m = 240.0
 clearance_m = 0.35
@@ -255,7 +253,6 @@ objects = [
   { kind = "medical_point", at = [-82.3576468, 39.2776420], heading = 173.8 },
   { kind = "radio_point", at = [-82.3594198, 39.2907914], heading = 182.3 },
   { kind = "radio_warning", at = [-82.3593975, 39.2898887], heading = 177.4 },
-  { kind = "radio_point", at = [-82.3597848, 39.3014746], heading = 53.7 },
   { kind = "radio_warning", at = [-82.3587919, 39.3016613], heading = 104.7 },
   { kind = "radio_point", at = [-82.3725683, 39.3050984], heading = 83.5 },
   { kind = "radio_warning", at = [-82.3714882, 39.3052874], heading = 71.4 },
@@ -266,8 +263,6 @@ objects = [
   { kind = "distance_sign", at = [-82.3602253, 39.2948056], heading = 249.5, model = "100", color = "white" },
   { kind = "distance_sign", at = [-82.3595315, 39.2949180], heading = 277.0, model = "50", color = "white" },
   { kind = "distance_sign", at = [-82.3592171, 39.3016886], heading = 83.9, model = "150", color = "white" },
-  { kind = "distance_sign", at = [-82.3597474, 39.3014958], heading = 53.7, model = "100", color = "white" },
-  { kind = "distance_sign", at = [-82.3602294, 39.3012561], heading = 65.3, model = "50", color = "white" },
   { kind = "intervention_car", at = [-82.3576750, 39.2779429], heading = 348.9 },
   { kind = "tape", line = [[-82.3610252, 39.2946011], [-82.3609727, 39.2946814], [-82.3608966, 39.2947019], [-82.3608411, 39.2947182], [-82.3607809, 39.2947368], [-82.3607206, 39.2947552]] },
   { kind = "no_public", at = [-82.3609875, 39.2946785], heading = 321.6 },

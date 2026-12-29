@@ -35,8 +35,18 @@ stream_width_m = 5.8
 stream_reach_m = 34.0
 note = "Township Highway F 3 concrete creek bridge (OSM way 893571443)"
 
+[[route.bridges]]
+lat = 39.2786178
+lon = -82.3911337
+kind = "bridge"
+style = "concrete"
+length_m = 26.0
+stream_width_m = 6.5
+stream_reach_m = 45.0
+note = "Township Road F-3 concrete bridge over Raccoon Creek"
+
 [timing]
-start = { lat = 39.2787033, lon = -82.3909287, note = "start, 0.16 km" }
+start = { lat = 39.2785000, lon = -82.3914200, note = "start, west of Raccoon Creek bridge" }
 finish = { lat = 39.2555008, lon = -82.3822231, note = "finish, 6.11 km" }
 stop = { lat = 39.2559231, lon = -82.3808884, note = "stop, 6.26 km" }
 
@@ -44,7 +54,7 @@ stop = { lat = 39.2559231, lon = -82.3808884, note = "stop, 6.26 km" }
 [[variants]]
 name = "reverse"
 reverse = true
-stop = { lat = 39.2793133, lon = -82.3895752, note = "reverse stop" }
+stop = { lat = 39.2794386, lon = -82.3909895, note = "reverse stop on OH-278" }
 rally = [
   { kind = "time_control", at = [-82.3820171, 39.2556769], heading = 30.5 },
   { kind = "time_control", at = [-82.3820832, 39.2556864], heading = 30.5 },
@@ -52,19 +62,6 @@ rally = [
   { kind = "start", at = [-82.3823183, 39.2555015], heading = 96.5 },
   { kind = "zone_end", at = [-82.3824030, 39.2554723], heading = 121.9 },
   { kind = "zone_end", at = [-82.3824160, 39.2555579], heading = 152.8 },
-  { kind = "finish_warning", at = [-82.3919170, 39.2782329], heading = 225.8 },
-  { kind = "finish_warning", at = [-82.3918696, 39.2781950], heading = 225.8 },
-  { kind = "finish", at = [-82.3909381, 39.2787170], heading = 242.0 },
-  { kind = "finish", at = [-82.3909173, 39.2786865], heading = 242.0 },
-  { kind = "stop_3", at = [-82.3905030, 39.2789227], heading = 239.8 },
-  { kind = "stop_3", at = [-82.3904708, 39.2788796], heading = 239.8 },
-  { kind = "stop_2", at = [-82.3902614, 39.2790298], heading = 239.7 },
-  { kind = "stop_2", at = [-82.3902891, 39.2789594], heading = 239.7 },
-  { kind = "stop_1", at = [-82.3899200, 39.2791828], heading = 239.7 },
-  { kind = "stop_1", at = [-82.3898914, 39.2791446], heading = 239.7 },
-  { kind = "stop", at = [-82.3895930, 39.2793192], heading = 239.7 },
-  { kind = "stop", at = [-82.3895729, 39.2792923], heading = 239.7 },
-  { kind = "canopy_tent", at = [-82.3895321, 39.2792843], heading = 59.7 },
   { kind = "radio_point", at = [-82.3823538, 39.2555095], heading = 111.5 },
   { kind = "ambulance", at = [-82.3823237, 39.2556880], heading = 21.3 },
   { kind = "medical_point", at = [-82.3824344, 39.2556321], heading = 181.0 },
@@ -73,7 +70,6 @@ rally = [
   { kind = "radio_warning", at = [-82.3927192, 39.2657203], heading = 112.9 },
   { kind = "radio_point", at = [-82.4039791, 39.2664978], heading = 238.1 },
   { kind = "radio_warning", at = [-82.4046364, 39.2658735], heading = 161.3 },
-  { kind = "radio_point", at = [-82.3907939, 39.2787382], heading = 239.5 },
   { kind = "distance_sign", at = [-82.4020915, 39.2615203], heading = 73.6, model = "150", color = "white" },
   { kind = "distance_sign", at = [-82.4025736, 39.2614028], heading = 66.5, model = "100", color = "white" },
   { kind = "distance_sign", at = [-82.4030562, 39.2611731], heading = 47.6, model = "50", color = "white" },
@@ -83,6 +79,20 @@ rally = [
   { kind = "jump_measure", at = [-82.3988740, 39.2613514], heading = 80.2, model = "10", color = "white" },
   { kind = "jump_measure", at = [-82.3989883, 39.2613367], heading = 80.2, model = "20", color = "white" },
   { kind = "jump_measure", at = [-82.3991028, 39.2613206], heading = 79.4, model = "30", color = "white" },
+  { kind = "finish_warning", at = [-82.3922911, 39.2779547], heading = 225.8 },
+  { kind = "finish_warning", at = [-82.3922762, 39.2778909], heading = 225.8 },
+  { kind = "finish", at = [-82.3914409, 39.2785186], heading = 242.9 },
+  { kind = "finish", at = [-82.3914138, 39.2784771], heading = 242.9 },
+  { kind = "stop_3", at = [-82.3909980, 39.2787063], heading = 233.9 },
+  { kind = "stop_3", at = [-82.3909615, 39.2786671], heading = 233.9 },
+  { kind = "stop_2", at = [-82.3909686, 39.2788528], heading = 164.0 },
+  { kind = "stop_2", at = [-82.3908737, 39.2787712], heading = 186.1 },
+  { kind = "stop_1", at = [-82.3910324, 39.2791415], heading = 172.6 },
+  { kind = "stop_1", at = [-82.3909551, 39.2791492], heading = 172.6 },
+  { kind = "stop", at = [-82.3910355, 39.2794356], heading = 183.8 },
+  { kind = "stop", at = [-82.3909422, 39.2794306], heading = 183.8 },
+  { kind = "canopy_tent", at = [-82.3909290, 39.2794494], heading = 4.4 },
+  { kind = "radio_point", at = [-82.3912903, 39.2785277], heading = 242.0 },
 ]
 
 [pacenotes]
@@ -94,8 +104,7 @@ grass = "green"
 dirt = "light"
 rock = "warm"
 verge = "pebbles"
-land_cover = false
-
+land_cover = true
 [roadside]
 enabled = true
 ditches = true
@@ -135,6 +144,7 @@ runs = [
 enabled = true
 trees = true
 buildings = true
+building_style = "detailed"
 max_distance_m = 100.0
 far_trees_m = 240.0
 clearance_m = 0.35
@@ -154,12 +164,16 @@ max_spectators = 300
 marshals = true
 # where they go: placed by the rules, then edited on the map; the build uses them as they are
 objects = [
-  { kind = "time_control", at = [-82.3904708, 39.2788796], heading = 59.8 },
-  { kind = "time_control", at = [-82.3905030, 39.2789227], heading = 59.8 },
-  { kind = "start", at = [-82.3909173, 39.2786865], heading = 62.0 },
-  { kind = "start", at = [-82.3909381, 39.2787170], heading = 62.0 },
-  { kind = "zone_end", at = [-82.3913031, 39.2785215], heading = 61.8 },
-  { kind = "zone_end", at = [-82.3913312, 39.2785623], heading = 61.8 },
+  { kind = "time_control", at = [-82.3912903, 39.2785277], heading = 62.0 },
+  { kind = "time_control", at = [-82.3913182, 39.2785686], heading = 62.0 },
+  { kind = "start", at = [-82.3914138, 39.2784771], heading = 62.9 },
+  { kind = "start", at = [-82.3914409, 39.2785186], heading = 62.9 },
+  { kind = "zone_end", at = [-82.3916415, 39.2783610], heading = 52.8 },
+  { kind = "zone_end", at = [-82.3916811, 39.2784015], heading = 52.8 },
+  { kind = "radio_point", at = [-82.3915249, 39.2784834], heading = 58.1 },
+  { kind = "ambulance", at = [-82.3917930, 39.2780816], heading = 225.8 },
+  { kind = "medical_point", at = [-82.3918088, 39.2782409], heading = 45.8 },
+  { kind = "intervention_car", at = [-82.3923997, 39.2779467], heading = 225.8 },
   { kind = "finish_warning", at = [-82.3822740, 39.2562093], heading = 359.1 },
   { kind = "finish_warning", at = [-82.3823385, 39.2561916], heading = 1.2 },
   { kind = "finish", at = [-82.3823183, 39.2555015], heading = 276.5 },
@@ -173,10 +187,6 @@ objects = [
   { kind = "stop", at = [-82.3809186, 39.2559263], heading = 210.1 },
   { kind = "stop", at = [-82.3808695, 39.2559041], heading = 210.1 },
   { kind = "canopy_tent", at = [-82.3808386, 39.2559190], heading = 27.7 },
-  { kind = "radio_point", at = [-82.3910198, 39.2786828], heading = 61.8 },
-  { kind = "ambulance", at = [-82.3912659, 39.2784293], heading = 241.8 },
-  { kind = "medical_point", at = [-82.3913441, 39.2785046], heading = 61.8 },
-  { kind = "intervention_car", at = [-82.3913862, 39.2783703], heading = 242.8 },
   { kind = "radio_point", at = [-82.4040103, 39.2665369], heading = 58.1 },
   { kind = "radio_warning", at = [-82.4028946, 39.2666582], heading = 114.4 },
   { kind = "radio_point", at = [-82.3935531, 39.2654258], heading = 200.0 },
@@ -240,8 +250,6 @@ objects = [
   { kind = "tape", line = [[-82.3822668, 39.2554353], [-82.3821876, 39.2554629], [-82.3821304, 39.2555030], [-82.3820883, 39.2555530], [-82.3820586, 39.2555958], [-82.3820257, 39.2556390]] },
   { kind = "no_public", at = [-82.3821916, 39.2554554], heading = 146.6 },
   { kind = "no_public", at = [-82.3820384, 39.2556135], heading = 120.5 },
-  { kind = "no_public", at = [-82.3903459, 39.2789278], heading = 149.8 },
-  { kind = "no_public", at = [-82.3903281, 39.2790115], heading = 329.7 },
   { kind = "no_public", at = [-82.4024093, 39.2665756], heading = 148.3 },
   { kind = "no_public", at = [-82.4024569, 39.2666356], heading = 328.3 },
   { kind = "no_public", at = [-82.3985834, 39.2613289], heading = 165.4 },
@@ -268,7 +276,6 @@ objects = [
   { kind = "spectator", at = [-82.3866334, 39.2595139], heading = 29.2, group = 105 },
   { kind = "spectator", at = [-82.3866263, 39.2595110], heading = 23.9, group = 105 },
   { kind = "crew_van", at = [-82.3865932, 39.2594714], heading = 135.0, model = "cargo", color = "white" },
-  { kind = "crowd_barrier", line = [[-82.3916069, 39.2784809], [-82.3916310, 39.2784683], [-82.3916550, 39.2784555]] },
   { kind = "tape", line = [[-82.3915973, 39.2784917], [-82.3916161, 39.2784820], [-82.3916347, 39.2784723], [-82.3916532, 39.2784625], [-82.3916715, 39.2784525]], group = 1 },
   { kind = "spectator", at = [-82.3916563, 39.2784734], heading = 140.1, group = 1 },
   { kind = "spectator", at = [-82.3916378, 39.2784868], heading = 149.5, group = 1 },
@@ -280,9 +287,6 @@ objects = [
   { kind = "spectator", at = [-82.3916686, 39.2784902], heading = 142.0, group = 1 },
   { kind = "spectator", at = [-82.3916432, 39.2784910], heading = 146.5, group = 1 },
   { kind = "spectator", at = [-82.3916606, 39.2784861], heading = 136.0, group = 1 },
-  { kind = "parked_car", at = [-82.3916481, 39.2782386], heading = 225.4, model = "suv", color = "beige" },
-  { kind = "parked_car", at = [-82.3918675, 39.2783712], heading = 224.5, model = "mpv", color = "white" },
-  { kind = "crew_van", at = [-82.3914450, 39.2785566], heading = 242.2, model = "passenger", color = "gray" },
   { kind = "crowd_barrier", line = [[-82.3988870, 39.2612638], [-82.3988549, 39.2612678], [-82.3988228, 39.2612717]] },
   { kind = "tape", line = [[-82.3989032, 39.2612567], [-82.3988785, 39.2612598], [-82.3988538, 39.2612629], [-82.3988291, 39.2612659], [-82.3988044, 39.2612689]], group = 2 },
   { kind = "spectator", at = [-82.3988682, 39.2612482], heading = 5.8, group = 2 },
@@ -312,8 +316,6 @@ objects = [
   { kind = "spectator", at = [-82.3824166, 39.2560846], heading = 89.3, group = 3 },
   { kind = "parked_car", at = [-82.3824496, 39.2558912], heading = 199.4, model = "suv", color = "gray" },
   { kind = "parked_car", at = [-82.3822843, 39.2558457], heading = 199.4, model = "estate", color = "red" },
-  { kind = "picnic_chair", at = [-82.3917584, 39.2784572], heading = 111.4, model = "folding", color = "blue" },
-  { kind = "picnic_chair", at = [-82.3916702, 39.2785271], heading = 142.4, model = "folding", color = "green" },
   { kind = "camping_tent", at = [-82.3987193, 39.2612131], heading = 314.6, model = "dome", color = "green" },
   { kind = "picnic_chair", at = [-82.3988545, 39.2612163], heading = 357.6, model = "upright", color = "gray" },
   { kind = "picnic_chair", at = [-82.3987624, 39.2612235], heading = 323.1, model = "folding", color = "white" },

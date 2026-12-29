@@ -29,6 +29,9 @@ Terrain elevation, road surfaces, forest canopy, ground colour, and road alignme
   - *Ohio Statewide Imagery Program (`OSIP`, 15 cm orthoimagery)*: ground colour and orthoimagery verification.
   - *OGRIP / USGS 3DEP Bare-Earth LiDAR DEM (`0.76–1.0 m`) & USGS 3DEP Ohio Statewide Phase 2 / Phase 3 Classified LiDAR Point Clouds (`EPSG:6550`)*: bare-earth road and terrain mesh, forest canopy trees, road width/camber, and distant terrain vista.
   - Sources & terms: <https://ogrip.oit.ohio.gov/> & <https://www.usgs.gov/3d-elevation-program>
+- **USGS / Multi-Resolution Land Characteristics (MRLC) Consortium — U.S. Federal Public Domain**
+  - *National Land Cover Database (`NLCD 2021 Land Cover L48`)*: regional park lawn, forest, meadow, crop, and wetland native ground land-cover classification.
+  - Source & terms: <https://www.mrlc.gov/>
 - **© OpenStreetMap contributors (ODbL 1.0)**
   - *OpenStreetMap roads (Overpass API)*: route alignment, surface network, bridges, creek crossings, and intersecting forest/township roads.
   - Licence: Open Data Commons Open Database License (ODbL) v1.0 — <https://www.openstreetmap.org/copyright>

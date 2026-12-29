@@ -139,8 +139,7 @@ grass = "lush"
 dirt = "soil"
 rock = "warm"
 verge = "pebbles"
-land_cover = false
-
+land_cover = true
 [roadside]
 enabled = true
 ditches = true
@@ -232,6 +231,7 @@ runs = [
 enabled = true
 trees = true
 buildings = true
+building_style = "detailed"
 max_distance_m = 100.0
 far_trees_m = 240.0
 clearance_m = 0.35

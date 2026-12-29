@@ -47,16 +47,6 @@ stream_azimuth_deg = 79.7
 note = "Pond Creek forest culvert"
 
 [[route.bridges]]
-lat = 38.7677070
-lon = -83.1450835
-kind = "culvert"
-style = "stone"
-length_m = 8.5
-stream_width_m = 3.4
-stream_reach_m = 24.0
-note = "Pound The Alarm hollow culvert (LiDAR 1.2 m creek channel)"
-
-[[route.bridges]]
 lat = 38.7563479
 lon = -83.1349935
 kind = "culvert"
@@ -112,6 +102,16 @@ stream_width_m = 5.2
 stream_reach_m = 32.0
 note = "Pound The Alarm concrete creek bridge (LiDAR 1.2 m creek channel)"
 
+[[route.bridges]]
+lat = 38.7196030
+lon = -83.1108170
+kind = "culvert"
+style = "concrete"
+length_m = 8.0
+stream_width_m = 3.5
+stream_reach_m = 26.0
+note = "Odle Creek concrete box culvert near finish"
+
 [timing]
 start = { lat = 38.8097924, lon = -83.1353891, note = "start, 0.17 km" }
 finish = { lat = 38.7208342, lon = -83.1115054, note = "finish, 13.04 km" }
@@ -159,10 +159,8 @@ rally = [
   { kind = "radio_point", at = [-83.1290245, 38.7943732], heading = 158.2 },
   { kind = "radio_warning", at = [-83.1294173, 38.7935880], heading = 229.1 },
   { kind = "radio_point", at = [-83.1354474, 38.8099053], heading = 142.7 },
-  { kind = "junction_arrow", at = [-83.1416311, 38.7652625], heading = 68.8, model = "straight", color = "orange" },
   { kind = "junction_arrow", at = [-83.1405934, 38.7655628], heading = 72.9, model = "straight", color = "yellow" },
   { kind = "junction_arrow", at = [-83.1450045, 38.7657762], heading = 92.7, model = "right", color = "orange" },
-  { kind = "junction_arrow", at = [-83.1440224, 38.7654547], heading = 130.0, model = "right", color = "yellow" },
   { kind = "junction_arrow", at = [-83.1303542, 38.7805572], heading = 242.7, model = "straight", color = "orange" },
   { kind = "junction_arrow", at = [-83.1312049, 38.7801556], heading = 233.4, model = "straight", color = "yellow" },
   { kind = "junction_arrow", at = [-83.1350431, 38.8093968], heading = 152.9, model = "straight", color = "orange" },
@@ -171,14 +169,10 @@ rally = [
   { kind = "distance_sign", at = [-83.1368820, 38.7651013], heading = 173.0, model = "100", color = "white" },
   { kind = "distance_sign", at = [-83.1369530, 38.7655480], heading = 173.8, model = "50", color = "white" },
   { kind = "distance_sign", at = [-83.1437019, 38.7652188], heading = 125.3, model = "150", color = "white" },
-  { kind = "distance_sign", at = [-83.1441854, 38.7655522], heading = 126.4, model = "100", color = "white" },
-  { kind = "distance_sign", at = [-83.1446924, 38.7657376], heading = 104.2, model = "50", color = "white" },
   { kind = "distance_sign", at = [-83.1249854, 38.7818936], heading = 260.5, model = "150", color = "white" },
   { kind = "distance_sign", at = [-83.1243269, 38.7819403], heading = 267.8, model = "100", color = "white" },
   { kind = "distance_sign", at = [-83.1237624, 38.7819305], heading = 278.9, model = "50", color = "white" },
   { kind = "ambulance", at = [-83.1435620, 38.7650293], heading = 302.3 },
-  { kind = "medical_point", at = [-83.1433834, 38.7650587], heading = 115.2 },
-  { kind = "medical_warning", at = [-83.1422353, 38.7650506], heading = 87.2 },
   { kind = "jump_measure", at = [-83.1441522, 38.7700128], heading = 199.9, model = "10", color = "white" },
   { kind = "jump_measure", at = [-83.1441142, 38.7700979], heading = 199.9, model = "20", color = "white" },
   { kind = "jump_measure", at = [-83.1440774, 38.7701837], heading = 199.0, model = "30", color = "white" },
@@ -187,14 +181,17 @@ rally = [
 [pacenotes]
 crests = true
 
+[[pacenotes.edits]]
+at = [-83.1422322, 38.7650725]
+delete = true
+
 [native_ground]
 enabled = true
 grass = "green"
 dirt = "soil"
 rock = "warm"
 verge = "pebbles"
-land_cover = false
-
+land_cover = true
 [roadside]
 enabled = true
 ditches = true
@@ -240,10 +237,6 @@ runs = [
   { kind = "ditch", side = "right", start = [-83.1411682, 38.7722796], end = [-83.1416211, 38.7719743] },
   { kind = "ditch", side = "right", start = [-83.1416792, 38.7719184], end = [-83.1426394, 38.7710594] },
   { kind = "ditch", side = "right", start = [-83.1432671, 38.7709484], end = [-83.1437894, 38.7707764] },
-  { kind = "ditch", side = "left", start = [-83.1442263, 38.7699375], end = [-83.1446836, 38.7688985] },
-  { kind = "ditch", side = "right", start = [-83.1449580, 38.7681926], end = [-83.1450721, 38.7677512] },
-  { kind = "ditch", side = "right", start = [-83.1450949, 38.7676629], end = [-83.1452196, 38.7671326] },
-  { kind = "ditch", side = "left", start = [-83.1450263, 38.7657988], end = [-83.1436991, 38.7652536] },
   { kind = "ditch", side = "right", start = [-83.1434882, 38.7651439], end = [-83.1422179, 38.7650840] },
   { kind = "ditch", side = "left", start = [-83.1407799, 38.7654870], end = [-83.1393328, 38.7656711] },
   { kind = "ditch", side = "right", start = [-83.1388962, 38.7656889], end = [-83.1376065, 38.7659361] },
@@ -282,6 +275,7 @@ runs = [
 enabled = true
 trees = true
 buildings = true
+building_style = "detailed"
 max_distance_m = 100.0
 far_trees_m = 240.0
 clearance_m = 0.35
@@ -371,8 +365,6 @@ objects = [
   { kind = "junction_arrow", at = [-83.1302569, 38.7806042], heading = 61.1, model = "straight", color = "orange" },
   { kind = "junction_arrow", at = [-83.1292597, 38.7809375], heading = 66.6, model = "straight", color = "yellow" },
   { kind = "junction_arrow", at = [-83.1450045, 38.7657762], heading = 272.7, model = "left", color = "orange" },
-  { kind = "junction_arrow", at = [-83.1416531, 38.7652555], heading = 247.5, model = "straight", color = "orange" },
-  { kind = "junction_arrow", at = [-83.1427652, 38.7650403], heading = 265.8, model = "straight", color = "yellow" },
   { kind = "distance_sign", at = [-83.1235470, 38.7833599], heading = 354.2, model = "150", color = "white" },
   { kind = "distance_sign", at = [-83.1234271, 38.7829215], heading = 350.0, model = "100", color = "white" },
   { kind = "distance_sign", at = [-83.1233180, 38.7824759], heading = 356.3, model = "50", color = "white" },
@@ -429,7 +421,6 @@ objects = [
   { kind = "no_public", at = [-83.1377650, 38.7616971], heading = 302.3 },
   { kind = "no_public", at = [-83.1378440, 38.7615056], heading = 275.1 },
   { kind = "no_public", at = [-83.1297831, 38.7931317], heading = 243.8 },
-  { kind = "no_public", at = [-83.1435400, 38.7652132], heading = 33.9 },
   { kind = "no_public", at = [-83.1435337, 38.7651222], heading = 213.4 },
   { kind = "tape", line = [[-83.1345708, 38.7778041], [-83.1346013, 38.7777747]], group = 101 },
   { kind = "spectator", at = [-83.1345687, 38.7777846], heading = 299.2, group = 101 },

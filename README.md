@@ -7,8 +7,8 @@
 Complete **10-track / 20-drive (Forward & Reverse)** recreation of the **2026 Southern Ohio Forest Rally** (`SS1–SS20`, `122.16` competition miles / `196.70 km` across all 20 timed runs) spanning historic **Yoctangee Park** in Chillicothe, **Shawnee State Forest** (Scioto County), and **Zaleski State Forest** (Vinton & Athens Counties), Ohio, USA, built for **Assetto Corsa Rally**.
 
 - **In-Game Location:** `Southern Ohio Forest Rally` (`Chillicothe, Ohio, USA`, US flag, `98% Gravel / 2% Tarmac`)
-- **Latest Release:** [`v1.1.0`](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/tag/v1.1.0) ([Changelog & Patch Notes](CHANGELOG.md))
-- **Courses:** All 10 unique 2026 SOFR tracks (`98.35 km` / `61.08 mi` one-way; `196.70 km` / `122.16 mi` total across 20 Forward & Reverse drives)
+- **Latest Release:** [`v1.2.0`](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/tag/v1.2.0) ([Changelog & Patch Notes](CHANGELOG.md))
+- **Courses:** All 10 unique 2026 SOFR tracks (`98.89 km` / `61.45 mi` one-way; `197.78 km` / `122.90 mi` total across 20 Forward & Reverse drives)
 - **Made with:** [ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator) (`0.13.0`)
 - **Stage Design Licence:** [CC BY-SA 4.0](LICENSE) ([Credits & Attributions](CREDITS.md))
 
@@ -18,16 +18,16 @@ Complete **10-track / 20-drive (Forward & Reverse)** recreation of the **2026 So
 
 | Rally Stage | Track & Variants | Length | Surface | Elevation | Signature Real-World Features |
 |---|---|---:|---|---:|---|
-| **SS1 / SS2** | **Yoctangee Park** (+ Reverse) | 1.55 km (0.96 mi) | Tarmac | 185–194 m | Thursday evening kickoff street stage through historic Yoctangee Park, launching over the signature Chillicothe Levee / Borlands Crossing jump (`Jump` & `JumpMaybe`) to the Chillicothe High School Parc Exposé finish |
+| **SS1 / SS2** | **Yoctangee Park** (+ Reverse) | 1.55 km (0.96 mi) | Tarmac | 185–194 m | Full Chillicothe & Yoctangee Park replica: manicured park lawns (`0` wild shrubs), 25 connected crossroads (`4.30 km`), 9 paved parking lots (`7.41 ha`), Yoctangee Lake / Levee Ponds / Municipal Pool, 320 detailed 3D & brick civic buildings (`0` blocks), Victorian lamps, floodlights, gazebos & Borlands Crossing jump |
 | **SS3 / SS7** | **Diagon Alley** (+ Reverse) | 12.45 km (7.73 mi) | Gravel | 205–376 m | Classic Shawnee State Forest ridge-and-hollow gravel along State Forest Rd 13 & State Forest Rd 2 with stone hollow culverts, drainage ditches & farm clearings |
 | **SS4 / SS8** | **Disco Inferno** (+ Reverse) | 10.14 km (6.30 mi) | Gravel | 242–376 m | Technical Shawnee climb up State Forest Rd 1 onto State Forest Rd 2 & Rd 7 with 3D concrete creek bridges (`OverBridge`), stone culverts & rural pasture fences |
-| **SS5 / SS9** | **Top Gun North** (+ Reverse) | 21.50 km (13.35 mi) | Gravel | 225–386 m | Monster 21.50 km endurance test ('Top Gun North Short') across northern Shawnee State Forest along State Forest Rd 6, Pond Creek-Bear Creek Rd & Big Run Rd |
-| **SS6 / SS10** | **Pound The Alarm** (+ Reverse) | 12.88 km (8.00 mi) | Gravel | 187–360 m | Flowing northern Shawnee gravel ('Pound The Alarm South') from Tempevale Rd (FR 19) across State Forest Rd 1 & State Forest Rd 14 with 4 concrete creek bridges (`OverBridge`) |
-| **SS11 / SS16** | **Courtneys Web** (+ Reverse) | 5.51 km (3.42 mi) | Gravel | 222–314 m | Tight, tree-lined Zaleski State Forest gravel up Webb Hollow Rd to Forestry HQ with 3D concrete creek bridge (`OverBridge`) |
+| **SS5 / SS9** | **Top Gun North** (+ Reverse) | 21.50 km (13.35 mi) | Gravel | 225–386 m | Monster 21.50 km endurance test ('Top Gun North Short') across northern Shawnee State Forest featuring **Bear Lake** (`M_Water`) & lakeside picnic grove at Official Spectator Area 2 |
+| **SS6 / SS10** | **Pound The Alarm** (+ Reverse) | 13.39 km (8.32 mi) | Gravel | 187–360 m | Flowing northern Shawnee gravel ('Pound The Alarm South') realigned onto the true `0.75 m` LiDAR carved FR 1 / FR 14 mountain bench with 4 concrete creek bridges (`OverBridge`) & Odle Creek culvert |
+| **SS11 / SS16** | **Courtneys Web** (+ Reverse) | 5.54 km (3.44 mi) | Gravel | 222–314 m | Tight, tree-lined Zaleski State Forest gravel snapped to the real Webb Hollow Rd T-junction up to Forestry HQ with 3D concrete creek bridge (`OverBridge`) |
 | **SS12 / SS17** | **Bolster Hollow** (+ Reverse) | 5.70 km (3.54 mi) | Gravel | 216–305 m | Narrow Vinton County hollow run along Bolster Rd, Bolster Hollow Rd & Coalmont Hollow Rd with stone hollow culvert & sandstone rockfaces |
 | **SS13 / SS18** | **Irish Ridge** (+ Reverse) | 14.34 km (8.91 mi) | Gravel | 219–325 m | High-speed Zaleski ridgetop rollercoaster down Irish Ridge Rd & Long Ridge Rd with concrete creek bridge (`OverBridge`) and deep valley drops |
-| **SS14 / SS19** | **Will Tract South** (+ Reverse) | 5.96 km (3.70 mi) | Gravel | 215–310 m | Rhythmic Zaleski forest sprint along Township Hwy F-1 & F-3 crossing the Moonville valley concrete creek bridge (`OverBridge`) |
-| **SS15 / SS20** | **Church of the Raccoons** (+ Reverse) | 8.33 km (5.17 mi) | Gravel | 212–323 m | Official Power Stage finale down East Raccoon Rd & Baptist Church Rd featuring twin Raccoon Creek valley concrete bridges (`OverBridge`) |
+| **SS14 / SS19** | **Will Tract South** (+ Reverse) | 5.91 km (3.67 mi) | Gravel | 215–310 m | Rhythmic Zaleski forest sprint staging off OH-278 across the Raccoon Creek & Moonville valley concrete creek bridges (`OverBridge`) |
+| **SS15 / SS20** | **Church of the Raccoons** (+ Reverse) | 8.38 km (5.21 mi) | Gravel | 212–323 m | Official Power Stage finale down East Raccoon Rd & Baptist Church Rd snapped to the carved LiDAR S-switchback shelf with twin Raccoon Creek concrete bridges (`OverBridge`) |
 
 ### Stage Preview Gallery
 
@@ -55,7 +55,7 @@ Complete **10-track / 20-drive (Forward & Reverse)** recreation of the **2026 So
 
 ## Drag-and-Drop Installation (Prebuilt Mod)
 
-Because GitHub limits individual release files to 2 GiB and the complete 10-stage UE 5.6 mod totals **6.27 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.1.0`)**](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) is provided as **4 standard `.zip` archives** (built-in Windows Explorer works directly — no 7-Zip or split-archive tool needed):
+Because GitHub limits individual release files to 2 GiB and the complete 10-stage UE 5.6 mod totals **~6.3 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.2.0`)**](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) is provided as **4 standard `.zip` archives** (built-in Windows Explorer works directly — no 7-Zip or split-archive tool needed):
 
 1. Download all **4 `.zip` parts** from the [**latest Release**](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest):
    - `Southern_Ohio_Forest_Rally_2026_Part1_of_4.zip` *(Menu Registry, SS1/SS2 Yoctangee Park, SS3/SS7 Diagon Alley, SS4/SS8 Disco Inferno)*
@@ -94,7 +94,7 @@ Because GitHub limits individual release files to 2 GiB and the complete 10-stag
 - **True-to-Life Southern Ohio Surface Palettes & June 11–13, 2026 Sky Alignment:**
   - Color-matched dry pale buff/tan Shawnee & Zaleski crushed limestone/gravel and stony Appalachian hollow road looks (`elatia`, `greece`, `dirt_stony`) with regional sandstone/soil/pebble `[native_ground]` texturing, `98% Gravel / 2% Tarmac` location menu surface split, and June 11–13, 2026 (`UTC-4`) solar/skylight calibration eliminating blue shadow tint.
 - **Crisp, Non-Overspeaking WRC Co-Driver Pacenotes:**
-  - All 20 Forward and Reverse drives feature concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls, `0` geometry mismatches across `1,627` corner calls).
+  - All 20 Forward and Reverse drives feature concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls, `0` geometry mismatches across `1,674` corner calls).
   - Fast/medium setup corners exiting `<= 22 m` before tight braking corners automatically link forward (`Into` / `And`), and tight-corner triggers advance into straight braking zones so hairpins, squares, and Grade 1/2 corners are never called late.
 - **Normalized Ohio June Summer Sky & Official 10-Year Anniversary Branding:**
   - Balanced shadow/fog skylight tuning eliminating blue shadow tint, paired with the official **SOFR — Celebrating 10 Years** gold-and-black menu emblem (`logo.png`), car door rally plates (`plate.png`), and track-specific stage selection photography (`ss*/ss*.art.png`).
@@ -109,7 +109,7 @@ logo.png                    # Official 10-Year Anniversary SOFR menu emblem
 plate.png                   # Car door & hood rally plate artwork
 tile.png                    # Location selection card background
 LICENSE                     # Full CC BY-SA 4.0 legal text
-CHANGELOG.md                # Release history & v1.1.0 patch notes
+CHANGELOG.md                # Release history & v1.2.0 patch notes
 CREDITS.md                  # Tool & open-data attributions summary
 CODE_OF_CONDUCT.md          # Contributor Covenant Code of Conduct
 CONTRIBUTING.md             # Bug reporting & contribution guidelines
@@ -136,7 +136,7 @@ ss15/                       # SS15 / SS20 — Church of the Raccoons (8.33 km Gr
 
 ### Opening & Rebuilding From Project Source
 
-- **Players:** No build tools are needed — download and extract all **4 prebuilt `v1.1.0` release `.zip` archives** from [GitHub Releases](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
+- **Players:** No build tools are needed — download and extract all **4 prebuilt `v1.2.0` release `.zip` archives** from [GitHub Releases](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
 - **Stage Builders:** This project was built on [**ACR Map Generator**](https://github.com/icq4ever/ACRMapGenerator) `0.13.0` with custom Ohio/Appalachian builder extensions enabled:
   - **Custom Open-Data Providers (`EPSG:6550`):** `us_oh_ogrip_dem` (OGRIP / USGS 3DEP `0.76–1.0 m` LiDAR DEM), `us_oh_3dep_ept` (USGS 3DEP Ohio Statewide Phase 2 & Phase 3 classified EPT LiDAR point clouds), and `us_oh_osip` (OGRIP OSIP `15 cm` orthoimagery).
   - **Extended Strict TOML Schema Keys (`ss*/ss*.toml`):** `[[route.bridges]]` (3D concrete/stone/timber bridges & creek culverts), `[[route.fords]]` (3D low-water creek fords & bank boulders), `[rally] objects` `camping_tent` & `picnic_chair` CrowdProps, and `[export.stage_ir]` `verge_m` / `corner_cut_m` (calibrated track-limit corridors).
@@ -151,4 +151,5 @@ ss15/                       # SS15 / SS20 — Church of the Raccoons (8.33 km Gr
 - **Stage Design Licence:** [CC BY-SA 4.0](LICENSE) — see [CREDITS.md](CREDITS.md)
 - **Open Data:**
   - **OGRIP (State of Ohio) & USGS 3D Elevation Program (3DEP):** OSIP 15 cm orthoimagery, OGRIP / USGS 3DEP 1 m & 2.5 ft bare-earth LiDAR DEMs, and USGS 3DEP Ohio Statewide Phase 2 & Phase 3 classified LiDAR point clouds (public domain) — <https://ogrip.oit.ohio.gov/> & <https://www.usgs.gov/3d-elevation-program>
+  - **USGS / Multi-Resolution Land Characteristics (MRLC) Consortium:** National Land Cover Database (`NLCD 2021`, U.S. Federal public domain) — <https://www.mrlc.gov/>
   - **© OpenStreetMap contributors (ODbL 1.0):** Route alignment and road network — <https://www.openstreetmap.org/copyright>

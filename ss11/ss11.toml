@@ -75,12 +75,15 @@ rally = [
   { kind = "radio_warning", at = [-82.4094363, 39.3025744], heading = 348.1 },
   { kind = "radio_point", at = [-82.3935452, 39.2923244], heading = 331.9 },
   { kind = "junction_arrow", at = [-82.3954411, 39.2877908], heading = 95.1, model = "straight", color = "orange" },
-  { kind = "junction_arrow", at = [-82.3977547, 39.2967381], heading = 302.2, model = "right", color = "orange" },
   { kind = "junction_arrow", at = [-82.3990157, 39.2966421], heading = 271.0, model = "right", color = "yellow" },
   { kind = "jump_measure", at = [-82.4130594, 39.2988927], heading = 142.7, model = "10", color = "white" },
   { kind = "jump_measure", at = [-82.4131300, 39.2989642], heading = 142.7, model = "20", color = "white" },
   { kind = "jump_measure", at = [-82.4132007, 39.2990355], heading = 142.7, model = "30", color = "white" },
 ]
+
+[[variants.pacenotes]]
+at = [-82.3977431, 39.2968994]
+delete = true
 
 [pacenotes]
 crests = true
@@ -91,8 +94,7 @@ grass = "lush"
 dirt = "soil"
 rock = "lichen"
 verge = "pebbles"
-land_cover = false
-
+land_cover = true
 [roadside]
 enabled = true
 ditches = true
@@ -153,6 +155,7 @@ runs = [
 enabled = true
 trees = true
 buildings = true
+building_style = "detailed"
 max_distance_m = 100.0
 far_trees_m = 240.0
 clearance_m = 0.35
@@ -210,15 +213,10 @@ objects = [
   { kind = "radio_point", at = [-82.4095668, 39.2936475], heading = 296.8 },
   { kind = "radio_warning", at = [-82.4106065, 39.2940873], heading = 300.6 },
   { kind = "radio_point", at = [-82.3950793, 39.2877385], heading = 280.4 },
-  { kind = "junction_arrow", at = [-82.3977513, 39.2967423], heading = 122.2, model = "left", color = "orange" },
   { kind = "junction_arrow", at = [-82.3969314, 39.2962694], heading = 136.0, model = "left", color = "yellow" },
   { kind = "junction_arrow", at = [-82.3956724, 39.2878051], heading = 275.8, model = "straight", color = "orange" },
   { kind = "junction_arrow", at = [-82.3968046, 39.2879240], heading = 288.3, model = "straight", color = "yellow" },
-  { kind = "tape", line = [[-82.3977919, 39.2967895], [-82.3978364, 39.2968310]] },
   { kind = "plastic_barrier", at = [-82.3977964, 39.2968106], heading = 230.2 },
-  { kind = "plastic_barrier", at = [-82.3978105, 39.2968237], heading = 230.2 },
-  { kind = "no_public", at = [-82.3977888, 39.2967950], heading = 50.2 },
-  { kind = "no_public", at = [-82.3978289, 39.2968324], heading = 50.2 },
   { kind = "tape", line = [[-82.3956162, 39.2877752], [-82.3955472, 39.2877682]] },
   { kind = "plastic_barrier", at = [-82.3955944, 39.2877621], heading = 7.4 },
   { kind = "plastic_barrier", at = [-82.3955726, 39.2877598], heading = 7.4 },
@@ -239,10 +237,8 @@ objects = [
   { kind = "no_public", at = [-82.4117379, 39.2968342], heading = 285.8 },
   { kind = "no_public", at = [-82.4031204, 39.2941935], heading = 157.4 },
   { kind = "no_public", at = [-82.3986898, 39.2929950], heading = 69.9 },
-  { kind = "tape", line = [[-82.3959163, 39.2952870], [-82.3959546, 39.2953135]], group = 101 },
   { kind = "spectator", at = [-82.3959412, 39.2952871], heading = 29.4, group = 101 },
   { kind = "spectator", at = [-82.3959514, 39.2952941], heading = 38.4, group = 101 },
-  { kind = "crew_van", at = [-82.3960425, 39.2953736], heading = 314.5, model = "cargo", color = "white" },
   { kind = "tape", line = [[-82.4099583, 39.3042657], [-82.4099931, 39.3042828]], group = 102 },
   { kind = "spectator", at = [-82.4099764, 39.3042585], heading = 18.0, group = 102 },
   { kind = "spectator", at = [-82.4099848, 39.3042631], heading = 24.4, group = 102 },
