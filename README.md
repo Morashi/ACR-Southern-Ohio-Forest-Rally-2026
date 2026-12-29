@@ -54,7 +54,7 @@ Complete **10-track / 20-drive (Forward & Reverse)** recreation of the **2026 So
 
 ## Drag-and-Drop Installation (Prebuilt Mod)
 
-Because GitHub limits individual release files to 2 GiB and the complete 10-stage UE 5.6 mod totals **6.35 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.0.0`)**](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) is provided as **4 standard `.zip` archives** (built-in Windows Explorer works directly — no 7-Zip or split-archive tool needed):
+Because GitHub limits individual release files to 2 GiB and the complete 10-stage UE 5.6 mod totals **6.27 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.0.0`)**](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) is provided as **4 standard `.zip` archives** (built-in Windows Explorer works directly — no 7-Zip or split-archive tool needed):
 
 1. Download all **4 `.zip` parts** from the [**latest Release**](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest):
    - `Southern_Ohio_Forest_Rally_2026_Part1_of_4.zip` *(Menu Registry, SS1/SS2 Yoctangee Park, SS3/SS7 Diagon Alley, SS4/SS8 Disco Inferno)*
@@ -85,10 +85,13 @@ Because GitHub limits individual release files to 2 GiB and the complete 10-stag
 ## Key Features & Engineering Highlights
 
 - **OGRIP / USGS 3DEP Bare-Earth LiDAR & 15 cm OSIP Orthoimagery (`EPSG:6550`):** Road crowns, cambers, drainage ditches, sandstone rockfaces, hundreds of thousands of LiDAR-derived Appalachian hardwood canopy trees across Shawnee & Zaleski State Forests, and 15 cm Ohio OSIP orthoimagery come directly from Ohio's open elevation & imagery programs.
-- **Real-World Levee Jump, Bridges, Culverts & Rural Ohio Fences:**
-  - Signature `+0.68 m` Chillicothe flood levee / Borlands Crossing launch (`Jump` & `JumpMaybe`) on `SS1/SS2 Yoctangee Park`.
+- **Real-World Levee Jump, Bridges, Culverts, Official Spectator Zones & Course Media:**
+  - Signature `+0.68 m` Chillicothe flood levee / Borlands Crossing launch (`Jump` & `JumpMaybe`, with per-drive `10–30 m` jump distance boards) on `SS1/SS2 Yoctangee Park`.
   - `11` ortho/LiDAR-verified 3D concrete creek bridges (`OverBridge`) and `13` stone/concrete hollow culverts with flowing water channels and creek-bank boulders underneath.
   - `71` authentic Ohio park, spectator, homestead, and pasture fence runs (`4,175 m` of split-rail `wooden_fence`, livestock `barbed_net`, and wooden-post `barbed_wire`) — with zero artificial highway guardrails in open state forest.
+  - All 5 official **2026 SOFR Spectator Guide** viewing zones (`Spectator Areas 1–5`: Yoctangee Park / Borlands Crossing & Chillicothe High School Parc Exposé, Bear Lake / FR 4 on `SS5/SS9`, FR 1 on `SS6/SS10`, Gaskill Hill Rd on `SS11/SS16`, and Long Ridge Rd on `SS13/SS18`) plus accessible start/finish/junction enclosures, trackside DSLR/smartphone photographer pockets, broadcast media vans, and full Forward & Reverse FIA/ARA emergency controls (`ambulance`, `medical_point`, `intervention_car`).
+- **True-to-Life Southern Ohio Surface Palettes & June 11–13, 2026 Sky Alignment:**
+  - Color-matched dry pale buff/tan Shawnee & Zaleski crushed limestone/gravel and stony Appalachian hollow road looks (`elatia`, `greece`, `dirt_stony`) with regional sandstone/soil/pebble `[native_ground]` texturing, `98% Gravel / 2% Tarmac` location menu surface split, and June 11–13, 2026 (`UTC-4`) solar/skylight calibration eliminating blue shadow tint.
 - **Crisp, Non-Overspeaking WRC Co-Driver Pacenotes:**
   - All 20 Forward and Reverse drives feature concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls, `0` geometry mismatches across `1,627` corner calls).
   - Fast/medium setup corners exiting `<= 22 m` before tight braking corners automatically link forward (`Into` / `And`), and tight-corner triggers advance into straight braking zones so hairpins, squares, and Grade 1/2 corners are never called late.
