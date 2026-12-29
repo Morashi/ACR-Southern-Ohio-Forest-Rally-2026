@@ -77,6 +77,9 @@ rally = [
   { kind = "junction_arrow", at = [-82.3954411, 39.2877908], heading = 95.1, model = "straight", color = "orange" },
   { kind = "junction_arrow", at = [-82.3977547, 39.2967381], heading = 302.2, model = "right", color = "orange" },
   { kind = "junction_arrow", at = [-82.3990157, 39.2966421], heading = 271.0, model = "right", color = "yellow" },
+  { kind = "jump_measure", at = [-82.4130594, 39.2988927], heading = 142.7, model = "10", color = "white" },
+  { kind = "jump_measure", at = [-82.4131300, 39.2989642], heading = 142.7, model = "20", color = "white" },
+  { kind = "jump_measure", at = [-82.4132007, 39.2990355], heading = 142.7, model = "30", color = "white" },
 ]
 
 [pacenotes]
@@ -330,6 +333,15 @@ objects = [
   { kind = "picnic_chair", at = [-82.3961231, 39.2877278], heading = 7.7, model = "folding", color = "white" },
   { kind = "picnic_chair", at = [-82.3961714, 39.2877463], heading = 27.8, model = "upright", color = "blue" },
   { kind = "picnic_chair", at = [-82.3960019, 39.2877171], heading = 339.6, model = "upright", color = "green" },
+  { kind = "tape", line = [[-82.4130886, 39.2987835], [-82.4130618, 39.2987563]], group = 151 },
+  { kind = "spectator", at = [-82.4130908, 39.2987666], heading = 56.8, group = 151 },
+  { kind = "spectator", at = [-82.4130820, 39.2987599], heading = 48.5, group = 151 },
+  { kind = "jump_measure", at = [-82.3947350, 39.2943744], heading = 148.3, model = "10", color = "white" },
+  { kind = "jump_measure", at = [-82.3947914, 39.2944511], heading = 151.7, model = "20", color = "white" },
+  { kind = "jump_measure", at = [-82.3948476, 39.2945306], heading = 150.4, model = "30", color = "white" },
+  { kind = "jump_measure", at = [-82.4129825, 39.2987117], heading = 323.0, model = "10", color = "white" },
+  { kind = "jump_measure", at = [-82.4129091, 39.2986399], heading = 319.9, model = "20", color = "white" },
+  { kind = "jump_measure", at = [-82.4128353, 39.2985706], heading = 320.2, model = "30", color = "white" },
 ]
 
 [terrain]

@@ -179,6 +179,9 @@ rally = [
   { kind = "ambulance", at = [-83.1435620, 38.7650293], heading = 302.3 },
   { kind = "medical_point", at = [-83.1433834, 38.7650587], heading = 115.2 },
   { kind = "medical_warning", at = [-83.1422353, 38.7650506], heading = 87.2 },
+  { kind = "jump_measure", at = [-83.1441939, 38.7699193], heading = 199.9, model = "10", color = "white" },
+  { kind = "jump_measure", at = [-83.1442091, 38.7698853], heading = 199.9, model = "20", color = "white" },
+  { kind = "jump_measure", at = [-83.1442665, 38.7699394], heading = 199.9, model = "30", color = "white" },
 ]
 
 [pacenotes]
@@ -569,6 +572,13 @@ objects = [
   { kind = "picnic_chair", at = [-83.1415705, 38.7653851], heading = 200.5, model = "folding", color = "blue" },
   { kind = "picnic_chair", at = [-83.1117362, 38.7215174], heading = 63.3, model = "folding", color = "green" },
   { kind = "picnic_chair", at = [-83.1117031, 38.7214941], heading = 58.7, model = "upright", color = "gray" },
+  { kind = "tape", line = [[-83.1443664, 38.7697842], [-83.1443809, 38.7697519]], group = 151 },
+  { kind = "spectator", at = [-83.1443825, 38.7697755], heading = 114.3, group = 151 },
+  { kind = "spectator", at = [-83.1443877, 38.7697669], heading = 105.5, group = 151 },
+  { kind = "crew_van", at = [-83.1442900, 38.7696398], heading = 199.9, model = "cargo", color = "white" },
+  { kind = "jump_measure", at = [-83.1443854, 38.7696758], heading = 19.9, model = "10", color = "white" },
+  { kind = "jump_measure", at = [-83.1444238, 38.7695909], heading = 19.9, model = "20", color = "white" },
+  { kind = "jump_measure", at = [-83.1444622, 38.7695059], heading = 19.9, model = "30", color = "white" },
 ]
 
 [terrain]
