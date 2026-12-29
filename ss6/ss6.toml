@@ -179,9 +179,9 @@ rally = [
   { kind = "ambulance", at = [-83.1435620, 38.7650293], heading = 302.3 },
   { kind = "medical_point", at = [-83.1433834, 38.7650587], heading = 115.2 },
   { kind = "medical_warning", at = [-83.1422353, 38.7650506], heading = 87.2 },
-  { kind = "jump_measure", at = [-83.1441939, 38.7699193], heading = 199.9, model = "10", color = "white" },
-  { kind = "jump_measure", at = [-83.1442091, 38.7698853], heading = 199.9, model = "20", color = "white" },
-  { kind = "jump_measure", at = [-83.1442665, 38.7699394], heading = 199.9, model = "30", color = "white" },
+  { kind = "jump_measure", at = [-83.1441522, 38.7700128], heading = 199.9, model = "10", color = "white" },
+  { kind = "jump_measure", at = [-83.1441142, 38.7700979], heading = 199.9, model = "20", color = "white" },
+  { kind = "jump_measure", at = [-83.1440774, 38.7701837], heading = 199.0, model = "30", color = "white" },
 ]
 
 [pacenotes]
