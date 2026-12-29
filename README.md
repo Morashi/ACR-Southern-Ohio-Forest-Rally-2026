@@ -7,7 +7,7 @@
 Complete **10-track / 20-drive (Forward & Reverse)** recreation of the **2026 Southern Ohio Forest Rally** (`SS1–SS20`, `122.16` competition miles / `196.70 km` across all 20 timed runs) spanning historic **Yoctangee Park** in Chillicothe, **Shawnee State Forest** (Scioto County), and **Zaleski State Forest** (Vinton & Athens Counties), Ohio, USA, built for **Assetto Corsa Rally**.
 
 - **In-Game Location:** `Southern Ohio Forest Rally` (`Chillicothe, Ohio, USA`, US flag, `98% Gravel / 2% Tarmac`)
-- **Latest Release:** [`v1.2.0`](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/tag/v1.2.0) ([Changelog & Patch Notes](CHANGELOG.md))
+- **Latest Release:** [`v1.3.0`](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/tag/v1.3.0) ([Changelog & Patch Notes](CHANGELOG.md))
 - **Courses:** All 10 unique 2026 SOFR tracks (`98.89 km` / `61.45 mi` one-way; `197.78 km` / `122.90 mi` total across 20 Forward & Reverse drives)
 - **Made with:** [ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator) (`0.13.0`)
 - **Stage Design Licence:** [CC BY-SA 4.0](LICENSE) ([Credits & Attributions](CREDITS.md))
@@ -18,7 +18,7 @@ Complete **10-track / 20-drive (Forward & Reverse)** recreation of the **2026 So
 
 | Rally Stage | Track & Variants | Length | Surface | Elevation | Signature Real-World Features |
 |---|---|---:|---|---:|---|
-| **SS1 / SS2** | **Yoctangee Park** (+ Reverse) | 1.55 km (0.96 mi) | Tarmac | 185–194 m | Full Chillicothe & Yoctangee Park replica: manicured park lawns (`0` wild shrubs), 25 connected crossroads (`4.30 km`), 9 paved parking lots (`7.41 ha`), Yoctangee Lake / Levee Ponds / Municipal Pool, 320 detailed 3D & brick civic buildings (`0` blocks), Victorian lamps, floodlights, gazebos & Borlands Crossing jump |
+| **SS1 / SS2** | **Yoctangee Park** (+ Reverse) | 1.55 km (0.96 mi) | Tarmac | 185–194 m | Full Chillicothe & Yoctangee Park replica: manicured park lawns (`0` wild shrubs), 25 connected crossroads (`4.30 km`), 9 planar graded & striped parking lots (`7.41 ha`: 3D concrete curbs, 1,279 bay stripes, ADA symbols, wheel stops, floodlights & 186 bay-parked cars), Yoctangee Lake / Levee Ponds / Municipal Pool, 320 detailed 3D & brick civic buildings (`0` blocks) & Borlands Crossing jump |
 | **SS3 / SS7** | **Diagon Alley** (+ Reverse) | 12.45 km (7.73 mi) | Gravel | 205–376 m | Classic Shawnee State Forest ridge-and-hollow gravel along State Forest Rd 13 & State Forest Rd 2 with stone hollow culverts, drainage ditches & farm clearings |
 | **SS4 / SS8** | **Disco Inferno** (+ Reverse) | 10.14 km (6.30 mi) | Gravel | 242–376 m | Technical Shawnee climb up State Forest Rd 1 onto State Forest Rd 2 & Rd 7 with 3D concrete creek bridges (`OverBridge`), stone culverts & rural pasture fences |
 | **SS5 / SS9** | **Top Gun North** (+ Reverse) | 21.50 km (13.35 mi) | Gravel | 225–386 m | Monster 21.50 km endurance test ('Top Gun North Short') across northern Shawnee State Forest featuring **Wolf Den Lake** (`M_Water`, `1.45 ha`) & Spectator Area 2 picnic grove |
@@ -55,7 +55,7 @@ Complete **10-track / 20-drive (Forward & Reverse)** recreation of the **2026 So
 
 ## Drag-and-Drop Installation (Prebuilt Mod)
 
-Because GitHub limits individual release files to 2 GiB and the complete 10-stage UE 5.6 mod totals **~6.3 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.2.0`)**](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) is provided as **4 standard `.zip` archives** (built-in Windows Explorer works directly — no 7-Zip or split-archive tool needed):
+Because GitHub limits individual release files to 2 GiB and the complete 10-stage UE 5.6 mod totals **~6.5 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.3.0`)**](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) is provided as **4 standard `.zip` archives** (built-in Windows Explorer works directly — no 7-Zip or split-archive tool needed):
 
 1. Download all **4 `.zip` parts** from the [**latest Release**](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest):
    - `Southern_Ohio_Forest_Rally_2026_Part1_of_4.zip` *(Menu Registry, SS1/SS2 Yoctangee Park, SS3/SS7 Diagon Alley, SS4/SS8 Disco Inferno)*
@@ -93,9 +93,13 @@ Because GitHub limits individual release files to 2 GiB and the complete 10-stag
   - All 5 official **2026 SOFR Spectator Guide** viewing zones (`Spectator Areas 1–5`: Yoctangee Park / Borlands Crossing & Chillicothe High School Parc Exposé, Bear Lake / FR 4 on `SS5/SS9`, FR 1 on `SS6/SS10`, Gaskill Hill Rd on `SS11/SS16`, and Long Ridge Rd on `SS13/SS18`) plus accessible start/finish/junction enclosures, trackside DSLR/smartphone photographer pockets, broadcast media vans, and full Forward & Reverse FIA/ARA emergency controls (`ambulance`, `medical_point`, `intervention_car`).
 - **True-to-Life Southern Ohio Surface Palettes & June 11–13, 2026 Sky Alignment:**
   - Color-matched dry pale buff/tan Shawnee & Zaleski crushed limestone/gravel and stony Appalachian hollow road looks (`elatia`, `greece`, `dirt_stony`) with regional sandstone/soil/pebble `[native_ground]` texturing, `98% Gravel / 2% Tarmac` location menu surface split, and June 11–13, 2026 (`UTC-4`) solar/skylight calibration eliminating blue shadow tint.
-- **Crisp, Non-Overspeaking WRC Co-Driver Pacenotes:**
-  - All 20 Forward and Reverse drives feature concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls, `0` geometry mismatches across `1,674` corner calls).
-  - Fast/medium setup corners exiting `<= 22 m` before tight braking corners automatically link forward (`Into` / `And`), and tight-corner triggers advance into straight braking zones so hairpins, squares, and Grade 1/2 corners are never called late.
+- **Crisp, Non-Overspeaking WRC Co-Driver Pacenotes (`100%` `DT_EN0` + `DT_EN1` Dual-Voice Parity):**
+  - All 20 Forward and Reverse drives feature complete sweeper/medium-bend coverage (`0` silent `> 240 m` curvy stretches), concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls), `100%` `DT_EN0` + `DT_EN1` dual-voice audio parity (`0` silent missing-token dropouts), and `0` geometry mismatches across `1,696` compiled corner calls (`2,614` rows).
+  - Wide/medium setup corners exiting `<= 28 m` before any strictly tighter `<= Grade 4` corner automatically link forward (`Into` / `And`), and tight-corner triggers advance into straight braking zones so hairpins, squares, and tightening sequences are never missed or called late.
+- **Planar Graded & Striped Civic Parking Lots, LiDAR Culvert Bridging & Authentic ARA Stage Setups (`v1.3.0`):**
+  - All 9 Yoctangee Park parking lots (`7.41 ha`) feature trimmed least-squares planar drainage grading (`<= 2.0%` grade), `0 cm` road-edge ties, `3.5 m` raised-cosine aprons, `512` 3D concrete perimeter curbs with open driveway entrances, `1,279` coplanar white/yellow bay stripes, `15` ADA symbols, `60` directional arrows, `763` concrete wheel stops, `30` floodlight poles, and `186` bay-aligned parked cars.
+  - Inner `±2.0 m` carriageway profile tracking, symmetric & asymmetric bare-earth culvert/ravine V-notch bridging (`0` culvert V-kinks `> 0.80 m`, `0` off-bench stretches including `SS6` & `SS13` bench realignments), jump-preserving DEM despiking, and Huber-capped `<= 6.5%` crossfall across all 10 stages.
+  - Authentic ARA stage furniture across all 20 drives: digital `race_timer` start-line countdown clocks, Stop-control `marshal_desk` + `fire_extinguisher` stations under `canopy_tent`s, track-parallel `sponsor_banner`s & `portable_light` floodlight towers, branded/reflective `crowd_barrier` covers (`Subaru`, `ACR`, `Toyota`, `yellow`, `red`), orange `safety_net` spectator fencing across all 9 forest stages, and animated flag/chair/umbrella spectators.
 - **Normalized Ohio June Summer Sky & Official 10-Year Anniversary Branding:**
   - Balanced shadow/fog skylight tuning eliminating blue shadow tint, paired with the official **SOFR — Celebrating 10 Years** gold-and-black menu emblem (`logo.png`), car door rally plates (`plate.png`), and track-specific stage selection photography (`ss*/ss*.art.png`).
 
@@ -109,7 +113,7 @@ logo.png                    # Official 10-Year Anniversary SOFR menu emblem
 plate.png                   # Car door & hood rally plate artwork
 tile.png                    # Location selection card background
 LICENSE                     # Full CC BY-SA 4.0 legal text
-CHANGELOG.md                # Release history & v1.2.0 patch notes
+CHANGELOG.md                # Release history & v1.3.0 patch notes
 CREDITS.md                  # Tool & open-data attributions summary
 CODE_OF_CONDUCT.md          # Contributor Covenant Code of Conduct
 CONTRIBUTING.md             # Bug reporting & contribution guidelines
@@ -136,7 +140,7 @@ ss15/                       # SS15 / SS20 — Church of the Raccoons (8.33 km Gr
 
 ### Opening & Rebuilding From Project Source
 
-- **Players:** No build tools are needed — download and extract all **4 prebuilt `v1.2.0` release `.zip` archives** from [GitHub Releases](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
+- **Players:** No build tools are needed — download and extract all **4 prebuilt `v1.3.0` release `.zip` archives** from [GitHub Releases](https://github.com/Morashi/ACR-Southern-Ohio-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
 - **Stage Builders:** This project was built on [**ACR Map Generator**](https://github.com/icq4ever/ACRMapGenerator) `0.13.0` with custom Ohio/Appalachian builder extensions enabled:
   - **Custom Open-Data Providers (`EPSG:6550`):** `us_oh_ogrip_dem` (OGRIP / USGS 3DEP `0.76–1.0 m` LiDAR DEM), `us_oh_3dep_ept` (USGS 3DEP Ohio Statewide Phase 2 & Phase 3 classified EPT LiDAR point clouds), and `us_oh_osip` (OGRIP OSIP `15 cm` orthoimagery).
   - **Extended Strict TOML Schema Keys (`ss*/ss*.toml`):** `[[route.bridges]]` (3D concrete/stone/timber bridges & creek culverts), `[[route.fords]]` (3D low-water creek fords & bank boulders), `[rally] objects` `camping_tent` & `picnic_chair` CrowdProps, and `[export.stage_ir]` `verge_m` / `corner_cut_m` (calibrated track-limit corridors).

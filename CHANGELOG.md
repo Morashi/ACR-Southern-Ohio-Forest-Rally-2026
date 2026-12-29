@@ -1,5 +1,22 @@
 # Changelog — 2026 Southern Ohio Forest Rally (Assetto Corsa Rally)
 
+## `v1.3.0` — Planar Graded & Striped Yoctangee Parking Lots, LiDAR Road-Bed & Culvert Elevation Pass, Complete WRC Dual-Voice Pacenotes & Authentic ARA Setups (2026-12-29)
+
+- **`SS1 / SS2 Yoctangee Park` 9 Planar Graded, Curbed & Striped Asphalt Parking Lots (`7.41 ha`, `2,770` Lot Instances):**
+  - Replaced raw bumpy DEM terrain inside all 9 paved parking lots with trimmed least-squares planar drainage grading (`<= 2.0%` grade, rejecting LiDAR parked-car/canopy height outliers), seamless `0 cm` road-edge ties (`7.5 m` reach), `3.5 m` raised-cosine terrain aprons, and dedicated `T_AlsaceAsphalt2_C` (`PM_SurfaceTarmacSmooth`) lot asphalt (`0` dirt/grass verge strips intruding across paved lots).
+  - Engineered full civic parking-lot detailing (`export/parking_lots.py`): `512` 3D raised concrete perimeter curbs (`SM_ConcreteSlabsA` + `MI_CementCurbsSekx41`) with open driveway entrances and white stop bars, `1,279` surface-tangent coplanar white/yellow painted stall stripes (`2.75 m x 5.40 m` bays + `6.80 m` drive aisles), `15` blue/white ADA accessible symbols, `60` directional aisle arrows, `763` precast concrete wheel stops, `30` lot floodlight poles (`SM_LightPoleB`), and `186` bay-aligned solid parked vehicles.
+- **LiDAR Inner Road-Bed Tracking, Culvert V-Notch Bridging & Final `SS6` / `SS13` Bench Realignments Across All 10 Stages (`20` Drives):**
+  - Upgraded road profile extraction (`process/centreline.py`) with inner `±2.0 m` planar carriageway tracking (`_road_bed_profile`), two-pass symmetric and asymmetric bare-earth hydro-breached culvert/ravine V-notch bridging (`_bridge_profile` + rim-walking `_apply_structures` with `2.8 m` Gaussian abutment fillets), localized DEM boulder/canopy despiking (`_despike_profile` protecting `±26 m` around surveyed jumps), and Huber-weighted inner carriageway crossfall (`MAX_CROSSFALL = 6.5%`, `cf_p95` `3.9%–6.5%`).
+  - Realigned and densified the remaining off-bench cords on `SS6 / SS10 Pound The Alarm` (`s = 11.25–11.30 km`) and `SS13 / SS18 Irish Ridge` (`s = 1.09–1.18 km`), achieving **`0` off-bench stretches** and **`0` culvert V-kinks (`> 0.80 m`)** across all 10 stages.
+- **Upgraded WRC Co-Driver Pacenotes (Sweeper Coverage, Wide-Into-Tight Linking & `100%` `DT_EN0` + `DT_EN1` Dual-Voice Parity):**
+  - Expanded medium-bend and fast-sweeper detection (`WRC_GENTLE_RADIUS = 520 m` with counter-steer micro-wiggle suppression, leaving **`0` silent `> 240 m` curvy stretches**), refined multi-apex compound corner splitting (`_split_compound_run`), and generalized wide-into-tight forward linking (`<= 28 m` inter-corner gap into any strictly tighter `<= Grade 4` corner) so faster setup bends never mask tighter corners in a sequence.
+  - Normalized every compiled Stage IR and UE 5.6 `DT_Pacenote*` DataTable across both vanilla English co-driver voice banks (`DT_EN0` and `DT_EN1`), eliminating `100%` of `DT_EN1`-missing tokens (`Dist130`, `Dist170`, `AtJunction -> Junction`, `OverCrest -> Crest`, `OverJump -> Jump`, `OverBump / Bump -> OverBumps / Bumps`, `WaterSplash -> ThroughWater`) across **`1,696` compiled corner calls** (`2,614` rows, `0` geometry mismatches, `0` fallback-placed corners, `<= 6` spoken tokens per utterance).
+- **Authentic ARA Stage Setups, Branded Crowd Barriers, Safety Snow-Fencing & Animated Spectators:**
+  - Added `20` `race_timer` (`SM_RaceTimer`) digital start-line countdown clocks (`1` Forward + `1` Reverse per stage), `20` Stop-control `marshal_desk` + `fire_extinguisher` stations under `canopy_tent`s, track-parallel `sponsor_banner`s & `portable_light` floodlight towers at Start controls and Spectator Areas, branded/reflective `crowd_barrier` covers (`subaru`, `acr`, `toyota`, `yellow`, `red`), orange `safety_net` spectator mesh fencing across all 9 forest stages, and 2-slot `AnimLOD0` animated crowd props (`flag`, `flagpole`, `chair`, `umbrella`).
+  - Verified `0` `dropped_on_road_total`, `0` `checks.failures`, and `0` pacenote mismatches across all `20` drives, both standalone against vanilla ACR (`98% Gravel / 2% Tarmac`) and co-mounted alongside **2026 Boone Forest Rally `v1.3.0`** and **Poland - Gmina Mragowo**.
+
+---
+
 ## `v1.2.0` — Full Yoctangee Park & Chillicothe Civic Replica, Sub-Metre LiDAR Road-Bench Realignments, Wolf Den Lake & Detailed Civic Buildings (2026-12-29)
 
 - **`SS1 / SS2 Yoctangee Park` Full Chillicothe Park & Street-Network Replica:**
