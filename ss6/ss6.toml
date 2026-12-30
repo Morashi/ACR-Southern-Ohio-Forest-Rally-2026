@@ -176,6 +176,8 @@ rally = [
   { kind = "jump_measure", at = [-83.1394545, 38.7657016], heading = 86.2, model = "20", color = "white" },
   { kind = "jump_measure", at = [-83.1395692, 38.7656951], heading = 86.2, model = "30", color = "white" },
   { kind = "race_timer", at = [-83.1114608, 38.7208997], heading = 242.1 },
+  { kind = "marshal_desk", at = [-83.1364875, 38.8107366], heading = 207.5 },
+  { kind = "fire_extinguisher", at = [-83.1364783, 38.8107339], heading = 207.5 },
 ]
 
 [[variants.pacenotes]]
@@ -185,10 +187,6 @@ extras = ["JumpMaybe"]
 
 [pacenotes]
 crests = true
-
-[[pacenotes.edits]]
-at = [-83.1422322, 38.7650725]
-delete = true
 
 [[pacenotes.edits]]
 at = [-83.1368759, 38.7648140]
@@ -583,11 +581,7 @@ objects = [
   { kind = "jump_measure", at = [-83.1369007, 38.7646329], heading = 357.9, model = "20", color = "white" },
   { kind = "jump_measure", at = [-83.1368998, 38.7645439], heading = 359.7, model = "30", color = "white" },
   { kind = "race_timer", at = [-83.1353998, 38.8097268], heading = 359.2 },
-  { kind = "marshal_desk", at = [-83.1108311, 38.7195445], heading = 31.8 },
-  { kind = "fire_extinguisher", at = [-83.1108400, 38.7195477], heading = 31.8 },
   { kind = "portable_light", at = [-83.1108129, 38.7195136], heading = 10.4, model = "tripod", color = "yellow" },
-  { kind = "marshal_desk", at = [-83.1364875, 38.8107366], heading = 207.5 },
-  { kind = "fire_extinguisher", at = [-83.1364783, 38.8107339], heading = 207.5 },
   { kind = "portable_light", at = [-83.1364318, 38.8107251], heading = 246.9, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-83.1351185, 38.8092965], heading = 9.7, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-83.1304260, 38.7805691], heading = 93.5, model = "tripod", color = "yellow" },
@@ -599,6 +593,8 @@ objects = [
   { kind = "sponsor_banner", at = [-83.1352025, 38.8094618], heading = 118.0 },
   { kind = "sponsor_banner", at = [-83.1302434, 38.7806333], heading = 201.8 },
   { kind = "sponsor_banner", at = [-83.1448972, 38.7658455], heading = 134.6 },
+  { kind = "marshal_desk", at = [-83.1108311, 38.7195445], heading = 31.8 },
+  { kind = "fire_extinguisher", at = [-83.1108400, 38.7195477], heading = 31.8 },
 ]
 
 [terrain]

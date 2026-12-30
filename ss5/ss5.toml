@@ -141,6 +141,8 @@ rally = [
   { kind = "medical_point", at = [-83.2064853, 38.7647931], heading = 12.1 },
   { kind = "medical_warning", at = [-83.2061319, 38.7656411], heading = 16.6 },
   { kind = "race_timer", at = [-83.1435747, 38.8040044], heading = 146.7 },
+  { kind = "marshal_desk", at = [-83.2435593, 38.7458301], heading = 68.3 },
+  { kind = "fire_extinguisher", at = [-83.2435640, 38.7458369], heading = 68.3 },
 ]
 
 [pacenotes]
@@ -687,11 +689,7 @@ objects = [
   { kind = "picnic_chair", at = [-83.1441435, 38.8044152], heading = 250.2, model = "upright", color = "green" },
   { kind = "picnic_chair", at = [-83.1441657, 38.8044438], heading = 229.1, model = "folding", color = "blue" },
   { kind = "race_timer", at = [-83.2437834, 38.7471251], heading = 218.0 },
-  { kind = "marshal_desk", at = [-83.1419124, 38.8047260], heading = 350.9 },
-  { kind = "fire_extinguisher", at = [-83.1419218, 38.8047238], heading = 350.9 },
   { kind = "portable_light", at = [-83.1418766, 38.8047105], heading = 330.1, model = "tripod", color = "yellow" },
-  { kind = "marshal_desk", at = [-83.2435593, 38.7458301], heading = 68.3 },
-  { kind = "fire_extinguisher", at = [-83.2435640, 38.7458369], heading = 68.3 },
   { kind = "portable_light", at = [-83.2435904, 38.7458689], heading = 109.6, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-83.2443314, 38.7476742], heading = 106.4, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-83.2064153, 38.7592323], heading = 178.8, model = "tripod", color = "yellow" },
@@ -702,6 +700,8 @@ objects = [
   { kind = "sponsor_banner", at = [-83.2442004, 38.7475538], heading = 354.9 },
   { kind = "sponsor_banner", at = [-83.2064532, 38.7591044], heading = 27.7 },
   { kind = "sponsor_banner", at = [-83.1635836, 38.7707494], heading = 6.4 },
+  { kind = "marshal_desk", at = [-83.1419124, 38.8047260], heading = 350.9 },
+  { kind = "fire_extinguisher", at = [-83.1419218, 38.8047238], heading = 350.9 },
 ]
 
 [terrain]

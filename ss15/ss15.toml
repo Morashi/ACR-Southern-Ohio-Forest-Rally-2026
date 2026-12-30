@@ -104,6 +104,8 @@ rally = [
   { kind = "jump_measure", at = [-82.3587148, 39.2882207], heading = 338.6, model = "20", color = "white" },
   { kind = "jump_measure", at = [-82.3586727, 39.2881368], heading = 338.6, model = "30", color = "white" },
   { kind = "race_timer", at = [-82.3897076, 39.2818338], heading = 255.1 },
+  { kind = "marshal_desk", at = [-82.3581274, 39.2757590], heading = 92.8 },
+  { kind = "fire_extinguisher", at = [-82.3581281, 39.2757667], heading = 92.8 },
 ]
 
 [pacenotes]
@@ -400,11 +402,7 @@ objects = [
   { kind = "jump_measure", at = [-82.3757184, 39.2989870], heading = 9.0, model = "20", color = "white" },
   { kind = "jump_measure", at = [-82.3757371, 39.2988979], heading = 8.6, model = "30", color = "white" },
   { kind = "race_timer", at = [-82.3577090, 39.2770239], heading = 238.1 },
-  { kind = "marshal_desk", at = [-82.3908135, 39.2806623], heading = 117.7 },
-  { kind = "fire_extinguisher", at = [-82.3908099, 39.2806695], heading = 117.7 },
   { kind = "portable_light", at = [-82.3908523, 39.2806476], heading = 94.6, model = "tripod", color = "yellow" },
-  { kind = "marshal_desk", at = [-82.3581274, 39.2757590], heading = 92.8 },
-  { kind = "fire_extinguisher", at = [-82.3581281, 39.2757667], heading = 92.8 },
   { kind = "portable_light", at = [-82.3581361, 39.2758031], heading = 129.1, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-82.3577616, 39.2776552], heading = 137.4, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-82.3629595, 39.3027635], heading = 185.7, model = "tripod", color = "yellow" },
@@ -416,6 +414,8 @@ objects = [
   { kind = "sponsor_banner", at = [-82.3577372, 39.2775031], heading = 28.8 },
   { kind = "sponsor_banner", at = [-82.3628656, 39.3026233], heading = 298.1 },
   { kind = "sponsor_banner", at = [-82.3894095, 39.2824532], heading = 257.3 },
+  { kind = "marshal_desk", at = [-82.3908135, 39.2806623], heading = 117.7 },
+  { kind = "fire_extinguisher", at = [-82.3908099, 39.2806695], heading = 117.7 },
 ]
 
 [terrain]

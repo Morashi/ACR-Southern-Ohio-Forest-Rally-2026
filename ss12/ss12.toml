@@ -83,6 +83,8 @@ rally = [
   { kind = "distance_sign", at = [-82.3903062, 39.3230682], heading = 217.0, model = "100", color = "white" },
   { kind = "distance_sign", at = [-82.3898619, 39.3233658], heading = 237.8, model = "50", color = "white" },
   { kind = "race_timer", at = [-82.3832879, 39.3054732], heading = 168.4 },
+  { kind = "marshal_desk", at = [-82.3818100, 39.3125268], heading = 51.4 },
+  { kind = "fire_extinguisher", at = [-82.3818171, 39.3125322], heading = 51.4 },
 ]
 
 [pacenotes]
@@ -336,11 +338,7 @@ objects = [
   { kind = "picnic_chair", at = [-82.3841678, 39.3056577], heading = 154.3, model = "upright", color = "green" },
   { kind = "picnic_chair", at = [-82.3839681, 39.3056451], heading = 221.1, model = "folding", color = "blue" },
   { kind = "race_timer", at = [-82.3820427, 39.3138435], heading = 206.0 },
-  { kind = "marshal_desk", at = [-82.3815522, 39.3049991], heading = 11.5 },
-  { kind = "fire_extinguisher", at = [-82.3815621, 39.3049998], heading = 11.5 },
   { kind = "portable_light", at = [-82.3815237, 39.3049745], heading = 349.1, model = "tripod", color = "yellow" },
-  { kind = "marshal_desk", at = [-82.3818100, 39.3125268], heading = 51.4 },
-  { kind = "fire_extinguisher", at = [-82.3818171, 39.3125322], heading = 51.4 },
   { kind = "portable_light", at = [-82.3818549, 39.3125567], heading = 92.7, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-82.3825032, 39.3143331], heading = 100.1, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-82.3953939, 39.3145188], heading = 24.5, model = "tripod", color = "yellow" },
@@ -352,6 +350,8 @@ objects = [
   { kind = "sponsor_banner", at = [-82.3823770, 39.3142189], heading = 357.3 },
   { kind = "sponsor_banner", at = [-82.3952334, 39.3146160], heading = 276.4 },
   { kind = "sponsor_banner", at = [-82.3841943, 39.3056040], heading = 125.8 },
+  { kind = "marshal_desk", at = [-82.3815522, 39.3049991], heading = 11.5 },
+  { kind = "fire_extinguisher", at = [-82.3815621, 39.3049998], heading = 11.5 },
 ]
 
 [terrain]
